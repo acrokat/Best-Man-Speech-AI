@@ -1,13 +1,50 @@
 import { Metadata } from 'next';
+import JsonLd from '@/components/JsonLd';
+import { breadcrumbSchema } from '@/lib/schema';
+import { legalPageSchema } from '@/lib/page-schema';
 
+const DESCRIPTION =
+  'The terms covering use of the Best Man Speech AI generator and guides: what the service provides, who owns the speech it writes, and liability limits.';
+
+// Same fix as /privacy: this page had no openGraph block of its own, so it
+// was sharing under the homepage's title and URL.
 export const metadata: Metadata = {
   title: 'Terms and Conditions',
-  description: 'Terms and Conditions for Best Man Speech AI.',
+  description: DESCRIPTION,
+  openGraph: {
+    type: 'website',
+    title: 'Terms and Conditions — Best Man Speech AI',
+    description: DESCRIPTION,
+    url: 'https://www.bestmanspeechai.com/terms',
+    images: ['/opengraph-image'],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Terms and Conditions — Best Man Speech AI',
+    description: DESCRIPTION,
+    images: ['/opengraph-image'],
+  },
+  alternates: {
+    canonical: 'https://www.bestmanspeechai.com/terms',
+  },
 };
 
 const TermsAndConditions = () => {
   return (
     <div className="min-h-screen bg-background py-24 px-4 sm:px-6 lg:px-8">
+      <JsonLd
+        data={legalPageSchema({
+          path: '/terms',
+          name: 'Terms and Conditions',
+          description: DESCRIPTION,
+        })}
+      />
+      <JsonLd
+        data={breadcrumbSchema([
+          { name: 'Home', path: '/' },
+          { name: 'Terms and Conditions', path: '/terms' },
+        ])}
+      />
       <div className="max-w-3xl mx-auto bg-card border border-border/60 rounded-2xl overflow-hidden">
         <div className="px-4 py-8 sm:p-10">
           <h1 className="font-display text-3xl font-medium text-foreground mb-8">Terms and Conditions for Best Man Speech AI</h1>

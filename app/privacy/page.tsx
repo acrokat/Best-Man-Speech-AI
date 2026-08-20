@@ -1,13 +1,51 @@
 import { Metadata } from 'next';
+import JsonLd from '@/components/JsonLd';
+import { breadcrumbSchema } from '@/lib/schema';
+import { legalPageSchema } from '@/lib/page-schema';
 
+const DESCRIPTION =
+  'What Best Man Speech AI collects and what it does not: we do not store the content of speeches or the personal details entered into the speech form.';
+
+// Without its own openGraph block this page inherited the layout's, so every
+// share of the privacy policy carried the homepage title and og:url. The
+// images are set explicitly because there is no OG card for this route.
 export const metadata: Metadata = {
   title: 'Privacy Policy',
-  description: 'Privacy Policy for Best Man Speech AI.',
+  description: DESCRIPTION,
+  openGraph: {
+    type: 'website',
+    title: 'Privacy Policy — Best Man Speech AI',
+    description: DESCRIPTION,
+    url: 'https://www.bestmanspeechai.com/privacy',
+    images: ['/opengraph-image'],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Privacy Policy — Best Man Speech AI',
+    description: DESCRIPTION,
+    images: ['/opengraph-image'],
+  },
+  alternates: {
+    canonical: 'https://www.bestmanspeechai.com/privacy',
+  },
 };
 
 const PrivacyPolicy = () => {
   return (
     <div className="min-h-screen bg-background py-24 px-4 sm:px-6 lg:px-8">
+      <JsonLd
+        data={legalPageSchema({
+          path: '/privacy',
+          name: 'Privacy Policy',
+          description: DESCRIPTION,
+        })}
+      />
+      <JsonLd
+        data={breadcrumbSchema([
+          { name: 'Home', path: '/' },
+          { name: 'Privacy Policy', path: '/privacy' },
+        ])}
+      />
       <div className="max-w-3xl mx-auto bg-card border border-border/60 rounded-2xl overflow-hidden">
         <div className="px-4 py-8 sm:p-10">
           <h1 className="font-display text-3xl font-medium text-foreground mb-8">Privacy Policy for Best Man Speech AI</h1>
