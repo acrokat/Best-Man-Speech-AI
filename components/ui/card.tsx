@@ -9,7 +9,9 @@ const Card = React.forwardRef<
   <div
     ref={ref}
     className={cn(
-      "rounded-xl border bg-card text-card-foreground shadow",
+      // One canonical surface: the same radius, border and elevation as the
+      // hand-rolled panels on the content pages.
+      "rounded-2xl border border-border/60 bg-card text-card-foreground shadow-sm",
       className
     )}
     {...props}

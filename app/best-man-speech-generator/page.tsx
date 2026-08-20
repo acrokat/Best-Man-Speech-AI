@@ -111,20 +111,20 @@ export default function BestManSpeechGeneratorPage(): JSX.Element {
 
       <div className="min-h-screen bg-background">
         {/* Hero */}
-        <div className="container mx-auto px-4 pt-24 pb-6">
+        <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8 pt-28 pb-8">
           <div className="text-center max-w-4xl mx-auto">
             <Sparkles className="w-14 h-14 text-primary mx-auto mb-6" />
-            <h1 className="font-display text-4xl md:text-6xl font-medium text-foreground mb-6 glow-text">
+            <h1 className="font-display text-4xl sm:text-5xl font-medium tracking-tight leading-tight text-foreground mb-6">
               Best Man Speech <span className="text-primary">Generator</span>
             </h1>
-            <p className="text-xl text-muted-foreground mb-6">
+            <p className="text-lg sm:text-xl text-muted-foreground leading-relaxed mb-8">
               Answer seven questions about the groom. Get a personalized best man speech in under a
               minute. Free, no signup.
             </p>
 
             {/* Front-loaded, self-contained answer — the pattern used across the
                 guide pages, for passage extraction by AI search surfaces. */}
-            <div className="max-w-3xl mx-auto mb-8 text-left bg-card border border-border/60 rounded-2xl px-6 py-6">
+            <div className="max-w-3xl mx-auto mb-8 text-left bg-card border border-border/60 rounded-2xl p-6 sm:p-8">
               <p className="text-muted-foreground leading-relaxed">
                 This best man speech generator turns your own stories about the groom into a finished
                 speech draft. You answer{' '}
@@ -163,12 +163,12 @@ export default function BestManSpeechGeneratorPage(): JSX.Element {
           <FormPage />
         </section>
 
-        <div className="container mx-auto px-4 pb-24">
+        <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8 pb-20 sm:pb-24">
           <div className="max-w-5xl mx-auto">
 
             {/* How it works */}
             <section className="mb-16">
-              <h2 className="font-display text-3xl font-medium text-center text-foreground mb-12">
+              <h2 className="font-display text-2xl sm:text-3xl font-medium tracking-tight text-center text-foreground mb-12">
                 How the Best Man Speech Generator Works
               </h2>
               <div className="grid md:grid-cols-3 gap-6">
@@ -181,7 +181,7 @@ export default function BestManSpeechGeneratorPage(): JSX.Element {
                         </div>
                         <step.icon className="w-6 h-6 text-primary" />
                       </div>
-                      <CardTitle className="font-display text-xl font-medium text-foreground">
+                      <CardTitle className="font-display text-lg font-medium text-foreground">
                         {step.title}
                       </CardTitle>
                       <CardDescription className="text-muted-foreground pt-2">
@@ -195,7 +195,7 @@ export default function BestManSpeechGeneratorPage(): JSX.Element {
 
             {/* What the generator asks */}
             <section className="mb-16">
-              <h2 className="font-display text-3xl font-medium text-center text-foreground mb-4">
+              <h2 className="font-display text-2xl sm:text-3xl font-medium tracking-tight text-center text-foreground mb-4">
                 What the Generator Asks You
               </h2>
               <p className="text-muted-foreground text-center max-w-2xl mx-auto mb-8">
@@ -220,7 +220,7 @@ export default function BestManSpeechGeneratorPage(): JSX.Element {
 
             {/* Why it works */}
             <section className="mb-16">
-              <h2 className="font-display text-3xl font-medium text-center text-foreground mb-12">
+              <h2 className="font-display text-2xl sm:text-3xl font-medium tracking-tight text-center text-foreground mb-12">
                 What You Get
               </h2>
               <div className="grid md:grid-cols-2 gap-6">
@@ -228,7 +228,7 @@ export default function BestManSpeechGeneratorPage(): JSX.Element {
                   <Card key={feature.title} className="bg-card border-border/60">
                     <CardHeader>
                       <feature.icon className="w-8 h-8 text-primary mb-3" />
-                      <CardTitle className="font-display text-xl font-medium text-foreground">
+                      <CardTitle className="font-display text-lg font-medium text-foreground">
                         {feature.title}
                       </CardTitle>
                       <CardDescription className="text-muted-foreground pt-2 leading-relaxed">
@@ -242,7 +242,7 @@ export default function BestManSpeechGeneratorPage(): JSX.Element {
 
             {/* Generator vs ChatGPT */}
             <section className="mb-16">
-              <h2 className="font-display text-3xl font-medium text-center text-foreground mb-8">
+              <h2 className="font-display text-2xl sm:text-3xl font-medium tracking-tight text-center text-foreground mb-10">
                 Why Not Just Use ChatGPT?
               </h2>
               <div className="max-w-3xl mx-auto space-y-5 text-muted-foreground leading-relaxed">
@@ -272,7 +272,7 @@ export default function BestManSpeechGeneratorPage(): JSX.Element {
 
             {/* Example output */}
             <section className="mb-16">
-              <h2 className="font-display text-3xl font-medium text-center text-foreground mb-4">
+              <h2 className="font-display text-2xl sm:text-3xl font-medium tracking-tight text-center text-foreground mb-4">
                 An Example of What It Generates
               </h2>
               <p className="text-muted-foreground text-center max-w-2xl mx-auto mb-8">
@@ -312,8 +312,8 @@ export default function BestManSpeechGeneratorPage(): JSX.Element {
 
             {/* Keep reading — in-body internal links */}
             <section className="mb-16">
-              <div className="bg-card border border-border/60 rounded-2xl px-6 py-8">
-                <h2 className="font-display text-2xl font-medium text-foreground mb-4">
+              <div className="bg-card border border-border/60 rounded-2xl p-6 sm:p-8">
+                <h2 className="font-display text-xl font-medium tracking-tight text-foreground mb-4">
                   Want to write it yourself instead?
                 </h2>
                 <ul className="list-disc list-inside space-y-2 text-muted-foreground">
@@ -358,17 +358,17 @@ export default function BestManSpeechGeneratorPage(): JSX.Element {
 
             {/* Final CTA */}
             <section className="text-center">
-              <Card className="bg-primary text-primary-foreground border-primary stage-ring">
+              <Card className="bg-primary text-primary-foreground border-primary">
                 <CardContent className="pt-8 pb-8">
                   <Sparkles className="w-12 h-12 mx-auto mb-4" />
-                  <h2 className="font-display text-3xl font-medium mb-4">
+                  <h2 className="font-display text-2xl sm:text-3xl font-medium tracking-tight mb-4">
                     Your Speech Is Seven Questions Away
                   </h2>
-                  <p className="text-xl mb-8 opacity-90 max-w-2xl mx-auto">
+                  <p className="text-lg sm:text-xl leading-relaxed opacity-90 max-w-2xl mx-auto mb-8">
                     Free, no signup, PDF included. Most people finish in about five minutes.
                   </p>
                   <Link href="#start">
-                    <Button size="lg" variant="secondary" className="bg-background text-primary hover:bg-background/90 rounded-full">
+                    <Button size="lg" variant="secondary" className="bg-background text-primary hover:bg-background/90">
                       Start the Generator
                     </Button>
                   </Link>

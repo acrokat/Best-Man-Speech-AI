@@ -17,19 +17,19 @@ const QuestionText: React.FC<QuestionTextProps> = ({ text, hint, action }) => {
 
   return (
     <motion.div
-      className="mb-4"
+      className="mb-5"
       initial="hidden"
       animate="visible"
       variants={textVariants}
     >
       <div className="flex items-start justify-between gap-3">
-        <h3 className="text-xl font-semibold leading-7 text-foreground">
+        <h3 className="font-display text-xl font-medium leading-snug tracking-tight text-foreground">
           {text}
         </h3>
         {action}
       </div>
       {hint && (
-        <p className="mt-2 text-sm text-muted-foreground">{hint}</p>
+        <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{hint}</p>
       )}
     </motion.div>
   );

@@ -105,11 +105,7 @@ const Navbar = () => {
       // behaviour is opt-in via the hash.
       return (
         <Link href="/creator#start">
-          <Button
-            className="bg-primary hover:bg-primary/90 text-primary-foreground transition-all duration-300 transform hover:scale-105"
-          >
-            Write Your Speech
-          </Button>
+          <Button>Write Your Speech</Button>
         </Link>
       );
     }
@@ -130,32 +126,38 @@ const Navbar = () => {
     <header
       ref={containerRef}
       className={cn(
-        'fixed top-0 z-50 w-full transition-all duration-300 backdrop-blur supports-[backdrop-filter]:bg-background/60 px-4 md:px-6 bg-background/95 shadow-md border-b'
+        'fixed top-0 z-50 w-full border-b px-4 transition-colors duration-300 md:px-6',
+        // Transparent over the hero, solid once the page moves under it — one
+        // less hard edge across the top of the fold.
+        isScrolled
+          ? 'border-border/60 bg-background/85 backdrop-blur-md'
+          : 'border-transparent bg-background/50 backdrop-blur-sm'
       )}
     >
-      <div className="container mx-auto flex h-14 max-w-7xl items-center justify-between gap-4">
+      <div className="mx-auto flex h-16 max-w-6xl items-center justify-between gap-4">
         {/* Left side */}
         <div className="flex items-center gap-2">
           {/* Mobile menu trigger */}
           {isMobile && (
             <Popover>
               <PopoverTrigger asChild>
-                <Button
-                  className="group hover:bg-accent hover:text-accent-foreground"
-                  variant="ghost"
-                  size="icon"
-                >
+                <Button className="group" variant="ghost" size="icon">
                   <HamburgerIcon />
                 </Button>
               </PopoverTrigger>
-              <PopoverContent align="start" className="w-48 p-2">
+              <PopoverContent align="start" className="w-52 p-2">
                 <NavigationMenu className="max-w-none">
                   <NavigationMenuList className="flex-col items-start gap-1">
                     {navigationLinks.map((link, index) => (
                       <NavigationMenuItem key={index} className="w-full">
                         <Link
                           href={link.href}
-                          className="flex w-full items-center rounded-md px-3 py-2 text-sm font-medium transition-colors hover:bg-accent hover:text-accent-foreground no-underline text-foreground/80"
+                          className={cn(
+                            "flex w-full items-center rounded-lg px-3 py-2 text-sm font-medium no-underline transition-colors",
+                            pathname === link.href
+                              ? "bg-twilight/30 text-foreground"
+                              : "text-muted-foreground hover:bg-accent hover:text-foreground"
+                          )}
                         >
                           {link.label}
                         </Link>
@@ -178,8 +180,8 @@ const Navbar = () => {
               href="/"
               className="flex items-center space-x-2 hover:opacity-90 transition-opacity"
             >
-              <PenSquare className="h-6 w-6 text-primary" />
-              <span className="text-lg font-bold text-foreground">BestManSpeechAI</span>
+              <PenSquare className="h-5 w-5 text-primary" />
+              <span className="font-display text-lg font-medium tracking-tight text-foreground">BestManSpeechAI</span>
             </Link>
             
             {/* Navigation menu */}
@@ -191,8 +193,12 @@ const Navbar = () => {
                       <Link
                         href={link.href}
                         className={cn(
-                          "group inline-flex h-9 w-max items-center justify-center rounded-md px-4 py-2 text-sm font-medium transition-colors hover:bg-accent hover:text-accent-foreground focus:bg-accent focus:text-accent-foreground focus:outline-none disabled:pointer-events-none disabled:opacity-50 no-underline",
-                          "text-foreground/80 hover:text-foreground"
+                          "group inline-flex h-9 w-max items-center justify-center rounded-full px-4 text-sm font-medium no-underline transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring/60",
+                          // Twilight Blue marks the page you are on. Amber is
+                          // reserved for the action, not for orientation.
+                          pathname === link.href
+                            ? "bg-twilight/30 text-foreground"
+                            : "text-muted-foreground hover:bg-accent hover:text-foreground"
                         )}
                       >
                         {link.label}

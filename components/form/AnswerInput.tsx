@@ -3,9 +3,15 @@ import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 import { RadioGroup, RadioGroupItem } from "@/components/ui/radio-group";
 import { Checkbox } from "@/components/ui/checkbox";
-import { Label } from "@/components/ui/label";
+import { Button } from "@/components/ui/button";
 import { motion, AnimatePresence } from "framer-motion";
 import { AlertCircle, Plus } from 'lucide-react';
+
+// One canonical option row for radio and checkbox questions: a bordered
+// surface that tints Twilight Blue once chosen, so the selected answer is
+// obvious without spending amber on it.
+const OPTION_ROW =
+  'flex w-full cursor-pointer items-center gap-3 rounded-lg border border-border/60 bg-background/30 p-3 text-base transition-colors hover:border-primary/40 hover:bg-muted/60 [&:has([data-state=checked])]:border-primary/50 [&:has([data-state=checked])]:bg-twilight/20';
 
 interface AnswerInputProps {
   type: 'text' | 'textarea' | 'radio' | 'checkbox';
@@ -85,7 +91,6 @@ const AnswerInput: React.FC<AnswerInputProps> = ({
             // Labels the phone's return key "next"/"go" instead of a generic
             // newline arrow. The window-level Enter handler does the advancing.
             enterKeyHint={isLastStep ? 'go' : 'next'}
-            className="w-full border-2 border-border focus:border-primary rounded-lg px-4 py-2 transition-all duration-300 ease-in-out focus:ring-2 focus:ring-primary/20"
           />
         );
       case 'textarea':
@@ -100,7 +105,7 @@ const AnswerInput: React.FC<AnswerInputProps> = ({
             autoCapitalize={autoCapitalize ?? 'sentences'}
             // No enterKeyHint here: Enter has to stay a newline in a textarea,
             // and promising "next" on the key would be a lie.
-            className="w-full border-2 border-border focus:border-primary rounded-lg px-4 py-2 transition-all duration-300 ease-in-out focus:ring-2 focus:ring-primary/20 resize-none"
+            className="resize-none"
             rows={4}
           />
         );
@@ -108,26 +113,14 @@ const AnswerInput: React.FC<AnswerInputProps> = ({
         return (
           <RadioGroup aria-label={label} value={value as string} onValueChange={onChange} className="space-y-2">
             {options?.map((option, index) => (
-              <div key={index} className="relative">
-                <motion.label
-                  htmlFor={`option-${index}`}
-                  className="flex items-center space-x-2 w-full cursor-pointer p-3 rounded-lg hover:bg-muted transition-colors duration-200"
-                  whileHover={{ scale: 1.005 }}
-                  whileTap={{ scale: 0.995 }}
-                >
-                  <RadioGroupItem
-                    value={option}
-                    id={`option-${index}`}
-                    className="text-primary focus:ring-primary"
-                  />
-                  <span className="text-foreground">{option}</span>
-                </motion.label>
-                <motion.div
-                  className="absolute inset-0 rounded-lg pointer-events-none"
-                  whileHover={{ boxShadow: "0 0 0 2px hsl(var(--primary) / 0.2)" }}
-                  transition={{ duration: 0.2 }}
-                />
-              </div>
+              <label
+                key={index}
+                htmlFor={`option-${index}`}
+                className={OPTION_ROW}
+              >
+                <RadioGroupItem value={option} id={`option-${index}`} />
+                <span className="text-foreground">{option}</span>
+              </label>
             ))}
           </RadioGroup>
         );
@@ -135,33 +128,24 @@ const AnswerInput: React.FC<AnswerInputProps> = ({
         return (
           <div className="space-y-2" role="group" aria-label={label}>
             {options?.concat(customOptions).map((option, index) => (
-              <div key={index} className="relative">
-                <motion.label
-                  htmlFor={`option-${index}`}
-                  className="flex items-center space-x-2 w-full cursor-pointer p-3 rounded-lg hover:bg-muted transition-colors duration-200"
-                  whileHover={{ scale: 1.005 }}
-                  whileTap={{ scale: 0.995 }}
-                >
-                  <Checkbox
-                    id={`option-${index}`}
-                    checked={(value as string[]).includes(option)}
-                    onCheckedChange={(checked) => {
-                      if (checked) {
-                        onChange([...(value as string[]), option]);
-                      } else {
-                        onChange((value as string[]).filter(item => item !== option));
-                      }
-                    }}
-                    className="text-primary focus:ring-primary"
-                  />
-                  <span className="text-foreground">{option}</span>
-                </motion.label>
-                <motion.div
-                  className="absolute inset-0 rounded-lg pointer-events-none"
-                  whileHover={{ boxShadow: "0 0 0 2px hsl(var(--primary) / 0.2)" }}
-                  transition={{ duration: 0.2 }}
+              <label
+                key={index}
+                htmlFor={`option-${index}`}
+                className={OPTION_ROW}
+              >
+                <Checkbox
+                  id={`option-${index}`}
+                  checked={(value as string[]).includes(option)}
+                  onCheckedChange={(checked) => {
+                    if (checked) {
+                      onChange([...(value as string[]), option]);
+                    } else {
+                      onChange((value as string[]).filter(item => item !== option));
+                    }
+                  }}
                 />
-              </div>
+                <span className="text-foreground">{option}</span>
+              </label>
             ))}
             {allowCustom && (
               <div className="mt-2">
@@ -171,18 +155,17 @@ const AnswerInput: React.FC<AnswerInputProps> = ({
                     value={customOption}
                     onChange={(e) => setCustomOption(e.target.value)}
                     placeholder="Add another"
-                    className="flex-grow border-2 border-border focus:border-primary rounded-lg px-4 py-2 transition-all duration-300 ease-in-out focus:ring-2 focus:ring-primary/20"
+                    className="flex-grow"
                   />
-                  <motion.button
+                  <Button
                     type="button"
+                    size="icon"
                     aria-label="Add option"
                     onClick={handleCustomOptionAdd}
-                    className="p-2 bg-primary text-primary-foreground rounded-full hover:bg-primary/90 focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2"
-                    whileHover={{ scale: 1.05 }}
-                    whileTap={{ scale: 0.95 }}
+                    className="shrink-0"
                   >
                     <Plus className="w-5 h-5" />
-                  </motion.button>
+                  </Button>
                 </div>
               </div>
             )}

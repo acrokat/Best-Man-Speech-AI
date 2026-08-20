@@ -14,26 +14,26 @@ export default function FaqSection({
   title?: string
 }) {
   return (
-    <section className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
-      <h2 className="font-display text-3xl font-medium text-center mb-10 text-foreground">
+    <section className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8 py-20 sm:py-24">
+      <h2 className="font-display text-2xl sm:text-3xl font-medium tracking-tight text-center text-foreground mb-10">
         {title}
       </h2>
       <div className="space-y-3">
         {items.map((item, index) => (
           <details
             key={index}
-            className="group bg-card border border-border/60 rounded-lg px-5 py-4 transition-colors hover:border-primary/40"
+            className="group rounded-2xl border border-border/60 bg-card p-5 sm:p-6 transition-colors hover:border-primary/40"
           >
-            <summary className="flex cursor-pointer items-center justify-between gap-4 font-medium text-foreground list-none [&::-webkit-details-marker]:hidden">
-              <h3 className="text-base sm:text-lg font-medium">{item.question}</h3>
+            <summary className="flex cursor-pointer list-none items-center justify-between gap-4 font-medium text-foreground [&::-webkit-details-marker]:hidden">
+              <h3 className="font-display text-base sm:text-lg font-medium tracking-tight">{item.question}</h3>
               <span
                 aria-hidden="true"
-                className="shrink-0 text-primary text-xl leading-none transition-transform duration-200 group-open:rotate-45"
+                className="shrink-0 text-xl leading-none text-primary transition-transform duration-200 group-open:rotate-45"
               >
                 +
               </span>
             </summary>
-            <p className="mt-3 text-muted-foreground leading-relaxed">{item.answer}</p>
+            <p className="mt-4 leading-relaxed text-muted-foreground">{item.answer}</p>
           </details>
         ))}
       </div>

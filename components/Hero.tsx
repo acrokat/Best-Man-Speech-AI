@@ -13,28 +13,29 @@ const Hero = () => {
 
   return (
     <div className="relative overflow-hidden stage-spotlight stage-grain">
-      {/* Spotlight cone */}
+      {/* A single hairline of stage light. Deliberately near-invisible: the
+          brand reads as celebratory minimalism, so this is texture, not decor. */}
       <div
         aria-hidden
-        className="pointer-events-none absolute left-1/2 top-0 h-[420px] w-[900px] -translate-x-1/2 opacity-60"
+        className="pointer-events-none absolute left-1/2 top-0 h-[360px] w-[820px] -translate-x-1/2 opacity-40"
         style={{
-          background: 'conic-gradient(from 180deg at 50% 0%, transparent 0deg, rgb(var(--primary) / 0.16) 12deg, transparent 24deg)',
-          filter: 'blur(2px)',
+          background: 'conic-gradient(from 180deg at 50% 0%, transparent 0deg, rgb(var(--primary) / 0.09) 14deg, transparent 28deg)',
+          filter: 'blur(6px)',
         }}
       />
 
-      <div className="relative max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 pt-20 sm:pt-24 pb-8 text-center">
+      <div className="relative max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 pt-24 sm:pt-32 pb-12 sm:pb-16 text-center">
         <motion.div
           initial={{ opacity: 0, y: 24 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6, ease: "easeOut" }}
         >
-          <h1 className="font-display text-4xl sm:text-5xl lg:text-6xl font-medium leading-[1.05] tracking-tight text-foreground glow-text">
+          <h1 className="font-display text-4xl sm:text-5xl lg:text-6xl font-medium leading-[1.05] tracking-tight text-foreground">
             Craft an Unforgettable{' '}
             <span className="block text-primary">Best Man Speech</span>
           </h1>
 
-          <p className="mt-4 text-base sm:text-lg text-muted-foreground max-w-2xl mx-auto text-balance">
+          <p className="mt-6 text-lg sm:text-xl leading-relaxed text-muted-foreground max-w-2xl mx-auto text-balance">
             Deliver the speech everyone&apos;s still talking about. Join thousands of best men who had the room laughing, crying, and cheering with our easy-to-use speech writing tool.
           </p>
         </motion.div>
@@ -43,7 +44,7 @@ const Hero = () => {
           initial={{ opacity: 0, y: 16 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6, delay: 0.3, ease: "easeOut" }}
-          className="mt-6 flex flex-col sm:flex-row items-center justify-center gap-4 sm:gap-6"
+          className="mt-10 flex flex-col sm:flex-row items-center justify-center gap-4 sm:gap-6"
         >
           <Button
             size="lg"
@@ -51,7 +52,7 @@ const Hero = () => {
               posthog.capture('cta_clicked', { location: 'hero' });
               scrollToForm();
             }}
-            className="bg-primary hover:bg-primary/90 text-primary-foreground stage-ring transition-all duration-300 hover:scale-[1.03] font-semibold px-8 py-6 text-base rounded-full"
+            className="h-12 px-8 text-base font-semibold"
           >
             Write my speech
           </Button>

@@ -43,12 +43,12 @@ const Creator = () => {
           { name: 'Write Your Speech', path: '/creator' },
         ])}
       />
-      <div className='pt-24 pb-6 px-4 sm:px-6 lg:px-8'>
-        <div className='max-w-7xl mx-auto text-center'>
-          <h1 className='font-display text-3xl sm:text-4xl font-bold tracking-tight'>
+      <div className='px-4 pb-10 pt-28 sm:px-6 sm:pt-32 lg:px-8'>
+        <div className='mx-auto max-w-3xl text-center'>
+          <h1 className='font-display text-4xl sm:text-5xl font-medium tracking-tight leading-tight text-foreground'>
             Write Your Best Man Speech
           </h1>
-          <p className='mt-3 text-muted-foreground max-w-2xl mx-auto'>
+          <p className='mx-auto mt-6 max-w-2xl text-lg leading-relaxed text-muted-foreground'>
             Answer a few quick questions and get a personalized speech in minutes — free, no signup required.
           </p>
         </div>

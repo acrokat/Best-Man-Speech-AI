@@ -143,7 +143,7 @@ const QuestionCard: React.FC<QuestionCardProps> = ({
             onMouseDown={keepFocusInField}
             disabled={isSubmitting}
             size="sm"
-            className="flex items-center gap-1.5 bg-primary text-primary-foreground hover:bg-primary/90"
+            className="flex items-center gap-1.5"
           >
             {isSubmitting ? (
               <>
@@ -184,7 +184,9 @@ const QuestionCard: React.FC<QuestionCardProps> = ({
     <motion.div
       ref={cardRef}
       tabIndex={-1}
-      className="md:bg-card md:shadow-lg md:rounded-xl md:px-8 md:py-6 md:mb-4 md:border md:border-accent focus:outline-none"
+      // No card treatment here: this already sits inside the form Card, and
+      // nesting two identical surfaces just drew a border no one could see.
+      className="focus:outline-none"
       initial="hidden"
       animate="visible"
       variants={cardVariants}
