@@ -27,6 +27,34 @@ export const contentDates: Record<string, ContentDates> = {
   '/short-best-man-speech': { published: '2026-08-10', updated: '2026-08-10' },
 }
 
+/**
+ * Last substantive change to the non-editorial routes — the app pages and the
+ * legal pages. These carry no visible byline, so they live apart from
+ * `contentDates`, but the sitemap still needs an honest `lastModified` for
+ * them. Bump when the page's content changes, not when its styling does.
+ */
+export const siteDates: Record<string, string> = {
+  '/': '2026-08-10',
+  '/best-man-speech-generator': '2026-08-10',
+  '/creator': '2026-08-10',
+  '/privacy': '2025-07-25',
+  '/terms': '2025-07-25',
+}
+
+/** The date the sitemap should report for a route. */
+export function lastModifiedFor(path: string): string {
+  const dates = contentDates[path]
+  if (dates) return dates.updated
+
+  const date = siteDates[path]
+  if (date) return date
+
+  throw new Error(
+    `No content date for ${path}. Add it to contentDates or siteDates so the ` +
+      'sitemap does not fall back to build time.'
+  )
+}
+
 const FORMATTER = new Intl.DateTimeFormat('en-US', {
   year: 'numeric',
   month: 'long',

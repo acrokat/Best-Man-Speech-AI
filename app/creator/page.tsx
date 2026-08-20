@@ -4,6 +4,7 @@ import FormPage from '@/components/form/FormPage'
 import { ScrollProvider } from '@/components/form/ScrollContext';
 import JsonLd from '@/components/JsonLd';
 import { softwareApplicationSchema, breadcrumbSchema } from '@/lib/schema';
+import { appPageSchema } from '@/lib/page-schema';
 
 /**
  * Deliberately NOT targeting "best man speech generator" — that head term now
@@ -13,22 +14,24 @@ import { softwareApplicationSchema, breadcrumbSchema } from '@/lib/schema';
  * "start"-intent queries.
  */
 export const metadata: Metadata = {
-  title: 'Write Your Speech',
+  // Matches the h1. The bare "Write Your Speech" carried no query at all and
+  // did not say which kind of speech — still not the generator head term.
+  title: 'Write Your Best Man Speech',
   description:
-    'Answer 7 quick questions about the groom and get your personalized speech in under 5 minutes. Free, no signup required.',
+    'Answer 7 quick questions about the groom and get your personalized best man speech in under 5 minutes. Free, no signup, no email, PDF included.',
   alternates: {
     canonical: 'https://www.bestmanspeechai.com/creator',
   },
   openGraph: {
     type: 'website',
-    title: 'Write Your Speech — Best Man Speech AI',
+    title: 'Write Your Best Man Speech — Best Man Speech AI',
     description:
       'Answer 7 quick questions about the groom and get your personalized speech in under 5 minutes. Free, no signup required.',
     url: 'https://www.bestmanspeechai.com/creator',
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Write Your Speech — Best Man Speech AI',
+    title: 'Write Your Best Man Speech — Best Man Speech AI',
     description: 'Answer 7 quick questions about the groom and get your speech in under 5 minutes.',
   },
 };
@@ -36,11 +39,19 @@ export const metadata: Metadata = {
 const Creator = () => {
   return (
     <ScrollProvider>
+      <JsonLd
+        data={appPageSchema({
+          path: '/creator',
+          name: 'Write Your Best Man Speech',
+          description:
+            'Answer 7 quick questions about the groom and get your personalized speech in under 5 minutes. Free, no signup required.',
+        })}
+      />
       <JsonLd data={softwareApplicationSchema()} />
       <JsonLd
         data={breadcrumbSchema([
           { name: 'Home', path: '/' },
-          { name: 'Write Your Speech', path: '/creator' },
+          { name: 'Write Your Best Man Speech', path: '/creator' },
         ])}
       />
       <div className='pt-24 pb-6 px-4 sm:px-6 lg:px-8'>

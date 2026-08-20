@@ -6,23 +6,34 @@ import { CheckCircle, Clock, Users, Lightbulb, Heart, Award, Mic } from 'lucide-
 import JsonLd from '@/components/JsonLd';
 import FaqSection from '@/components/FaqSection';
 import ArticleDates from '@/components/ArticleDates';
-import { howToSchema, articleSchema, breadcrumbSchema, faqSchema } from '@/lib/schema';
+import {
+  howToSchema,
+  articleSchema,
+  breadcrumbSchema,
+  faqSchema,
+  definedTermSchema,
+  BEST_MAN_SPEECH_TERM,
+} from '@/lib/schema';
+import { guidePageSchema } from '@/lib/page-schema';
 import { howToFaqs } from '@/lib/faqs';
 import { contentDates } from '@/lib/content-dates';
 
+// Title is the exact head term and nothing else. The previous one ran to 77
+// characters with the template suffix appended, so the SERP cut it mid-phrase;
+// "The Ultimate Guide" was the part being paid for in truncated pixels.
 export const metadata: Metadata = {
-  title: 'How to Write a Great Best Man Speech: The Ultimate Guide',
+  title: 'How to Write a Best Man Speech',
   description: 'Learn how to write a funny, heartfelt, and memorable best man speech with our complete guide. Get tips, structure, examples, and a step-by-step process.',
-  keywords: 'how to write a best man speech, best man speech tips, best man speech examples, best man speech structure, funny best man speech, public speaking',
+  keywords: 'how to write a best man speech, best man speech tips, best man speech examples, best man speech structure, best man speech outline, best man speech template',
   openGraph: {
-    title: 'How to Write a Great Best Man Speech: The Ultimate Guide',
+    title: 'How to Write a Great Best Man Speech',
     description: 'Master the art of the best man speech with our step-by-step guide. Perfect for any best man looking to deliver an unforgettable speech.',
     type: 'article',
     url: 'https://www.bestmanspeechai.com/how-to-write-a-speech',
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'How to Write a Great Best Man Speech: The Ultimate Guide',
+    title: 'How to Write a Great Best Man Speech',
     description: 'Your complete guide to writing a memorable best man speech for your best friend\'s wedding.',
   },
   alternates: {
@@ -78,6 +89,17 @@ const writingSteps = [
 export default function HowToWriteABestManSpeechPage(): JSX.Element {
   return (
     <div className="min-h-screen bg-background">
+      <JsonLd
+        data={guidePageSchema({
+          path: '/how-to-write-a-speech',
+          name: 'How to Write a Best Man Speech',
+          description:
+            'The complete guide to writing a best man speech: structure, openings, a full worked example, timing, and the mistakes to avoid.',
+        })}
+      />
+      {/* The site's definition of the term, emitted from the one page that
+          states it in visible copy. Every other guide points at this @id. */}
+      <JsonLd data={definedTermSchema(BEST_MAN_SPEECH_TERM)} />
       <JsonLd
         data={howToSchema({
           name: 'How to Write a Great Best Man Speech',

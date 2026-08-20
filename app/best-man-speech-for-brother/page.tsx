@@ -7,6 +7,7 @@ import JsonLd from '@/components/JsonLd';
 import FaqSection from '@/components/FaqSection';
 import ArticleDates from '@/components/ArticleDates';
 import { howToSchema, articleSchema, breadcrumbSchema, faqSchema } from '@/lib/schema';
+import { guidePageSchema } from '@/lib/page-schema';
 import { brotherFaqs } from '@/lib/faqs';
 import { contentDates } from '@/lib/content-dates';
 
@@ -87,6 +88,14 @@ const writingSteps = [
 export default function BestManSpeechForBrotherPage(): JSX.Element {
   return (
     <div className="min-h-screen bg-background">
+      <JsonLd
+        data={guidePageSchema({
+          path: '/best-man-speech-for-brother',
+          name: 'Best Man Speech for Your Brother',
+          description:
+            'How to write a best man speech for your brother — what only a sibling can say, how far to roast him with your parents in the room, and a full example.',
+        })}
+      />
       <JsonLd
         data={howToSchema({
           name: 'How to Write a Best Man Speech for Your Brother',

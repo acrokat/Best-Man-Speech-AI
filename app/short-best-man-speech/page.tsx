@@ -7,6 +7,7 @@ import JsonLd from '@/components/JsonLd';
 import FaqSection from '@/components/FaqSection';
 import ArticleDates from '@/components/ArticleDates';
 import { howToSchema, articleSchema, breadcrumbSchema, faqSchema } from '@/lib/schema';
+import { guidePageSchema } from '@/lib/page-schema';
 import { shortSpeechFaqs } from '@/lib/faqs';
 import { contentDates } from '@/lib/content-dates';
 
@@ -115,6 +116,14 @@ const cutList = [
 export default function ShortBestManSpeechPage(): JSX.Element {
   return (
     <div className="min-h-screen bg-background">
+      <JsonLd
+        data={guidePageSchema({
+          path: '/short-best-man-speech',
+          name: 'How to Write a Short Best Man Speech',
+          description:
+            'How to write a short best man speech — word counts by length, what to cut and in what order, and a full 90-second example that still lands.',
+        })}
+      />
       <JsonLd
         data={howToSchema({
           name: 'How to Write a Short Best Man Speech',
