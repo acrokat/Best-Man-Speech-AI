@@ -5,14 +5,37 @@ import { Button } from "@/components/ui/button";
 import JsonLd from '@/components/JsonLd';
 import FaqSection from '@/components/FaqSection';
 import ArticleDates from '@/components/ArticleDates';
-import { breadcrumbSchema, faqSchema } from '@/lib/schema';
+import { breadcrumbSchema, faqSchema, articleSchema } from '@/lib/schema';
+import { guidePageSchema } from '@/lib/page-schema';
+import { contentDates } from '@/lib/content-dates';
 import { twoGroomsFaqs } from '@/lib/faqs';
 
 // Title and description deliberately lead on "two grooms" and "same-sex
 // wedding" rather than "best man speech tips", which /tips already targets.
+// The subtitle moved out of the title and into the description: with the
+// template suffix appended the old one ran to 77 characters and truncated.
 export const metadata: Metadata = {
-  title: 'Best Man Speech for Two Grooms: A Same-Sex Wedding Guide',
-  description: 'How to write and deliver a best man speech at a two-groom wedding — who speaks, how to honour both grooms, and which traditional jokes to drop.',
+  title: 'Best Man Speech for Two Grooms',
+  description:
+    'A same-sex wedding guide to the best man speech: who gives it at a two-groom wedding, how to honour both grooms, and which traditional jokes to drop.',
+  keywords:
+    'best man speech for two grooms, same sex wedding best man speech, gay wedding speech, two grooms wedding speech, best man speech gay wedding',
+  openGraph: {
+    title: 'Best Man Speech for Two Grooms',
+    description:
+      'Who speaks at a two-groom wedding, how to give both grooms real presence, and the stock jokes that no longer apply.',
+    type: 'article',
+    url: 'https://www.bestmanspeechai.com/twogrooms',
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Best Man Speech for Two Grooms',
+    description:
+      'Who speaks at a two-groom wedding, how to honour both grooms, and which jokes to drop.',
+  },
+  alternates: {
+    canonical: 'https://www.bestmanspeechai.com/twogrooms',
+  },
 };
 
 const BestManSpeechTipsTwoGrooms = () => {
@@ -38,6 +61,26 @@ const BestManSpeechTipsTwoGrooms = () => {
 
   return (
     <div className="min-h-screen bg-background py-24 px-4 sm:px-6 lg:px-8">
+      <JsonLd
+        data={guidePageSchema({
+          path: '/twogrooms',
+          name: 'Best Man Speech for Two Grooms',
+          description:
+            'How to write and deliver a best man speech at a two-groom wedding — who speaks, how to honour both grooms, and which traditional jokes to drop.',
+          // Do/do-not list plus FAQ, not a step sequence — no HowTo.
+          hasHowTo: false,
+        })}
+      />
+      <JsonLd
+        data={articleSchema({
+          headline: 'Best Man Speech for Two Grooms: A Same-Sex Wedding Guide',
+          description:
+            'A same-sex wedding guide to the best man speech: who gives it at a two-groom wedding, how to honour both grooms, and which traditional jokes to drop.',
+          path: '/twogrooms',
+          datePublished: contentDates['/twogrooms'].published,
+          dateModified: contentDates['/twogrooms'].updated,
+        })}
+      />
       <JsonLd
         data={breadcrumbSchema([
           { name: 'Home', path: '/' },

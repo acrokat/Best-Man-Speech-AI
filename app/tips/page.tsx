@@ -5,12 +5,35 @@ import { Button } from "@/components/ui/button";
 import JsonLd from '@/components/JsonLd';
 import FaqSection from '@/components/FaqSection';
 import ArticleDates from '@/components/ArticleDates';
-import { breadcrumbSchema, faqSchema } from '@/lib/schema';
+import { breadcrumbSchema, faqSchema, articleSchema } from '@/lib/schema';
+import { guidePageSchema } from '@/lib/page-schema';
+import { contentDates } from '@/lib/content-dates';
 import { tipsFaqs } from '@/lib/faqs';
 
+// The old title ran to 71 characters once the "| Best Man Speech AI" template
+// was appended, so Google truncated the half that carried the keyword.
 export const metadata: Metadata = {
-  title: 'Best Man Speech Tips: What to Do and What to Avoid',
-  description: 'Practical best man speech tips — what to include, what to leave out, how long to speak, and how to open and close. Plus answers to the questions best men actually ask.',
+  title: "Best Man Speech Tips: Do's and Don'ts",
+  description:
+    'Best man speech tips from the do and do-not list: what to include, what to leave out, how long to speak, and how to open and close without losing the room.',
+  keywords:
+    'best man speech tips, best man speech dos and donts, best man speech advice, what to say in a best man speech, best man speech mistakes',
+  openGraph: {
+    title: "Best Man Speech Tips: Do's and Don'ts",
+    description:
+      'What to include, what to leave out, how long to speak, and how to open and close — plus the questions best men actually ask.',
+    type: 'article',
+    url: 'https://www.bestmanspeechai.com/tips',
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: "Best Man Speech Tips: Do's and Don'ts",
+    description:
+      'What to include, what to leave out, how long to speak, and how to open and close.',
+  },
+  alternates: {
+    canonical: 'https://www.bestmanspeechai.com/tips',
+  },
 };
 
 const BestManSpeechTips = () => {
@@ -35,6 +58,26 @@ const BestManSpeechTips = () => {
 
   return (
     <div className="min-h-screen bg-background py-24 px-4 sm:px-6 lg:px-8">
+      <JsonLd
+        data={guidePageSchema({
+          path: '/tips',
+          name: 'Best Man Speech Tips',
+          description:
+            'Best man speech tips: what to include, what to leave out, how long to speak, and how to open and close.',
+          // The page is a do/do-not list, not a sequence of steps — no HowTo.
+          hasHowTo: false,
+        })}
+      />
+      <JsonLd
+        data={articleSchema({
+          headline: "Best Man Speech Tips: Do's and Don'ts",
+          description:
+            'Best man speech tips from the do and do-not list: what to include, what to leave out, how long to speak, and how to open and close without losing the room.',
+          path: '/tips',
+          datePublished: contentDates['/tips'].published,
+          dateModified: contentDates['/tips'].updated,
+        })}
+      />
       <JsonLd
         data={breadcrumbSchema([
           { name: 'Home', path: '/' },
