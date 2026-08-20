@@ -52,6 +52,8 @@ const config = {
           DEFAULT: "rgb(var(--card))",
           foreground: "rgb(var(--card-foreground))",
         },
+        // Structural depth and selected states only — never a CTA colour.
+        twilight: "rgb(var(--twilight))",
       },
       borderRadius: {
         lg: "var(--radius)",
@@ -62,8 +64,15 @@ const config = {
         display: ["var(--font-display)"],
         sans: ["var(--font-sans)"],
       },
+      // Tailwind's default shadows are tuned for light surfaces and all but
+      // vanish on Obsidian Black. These are the same steps re-cut for a dark
+      // ground: tight, low-opacity, no coloured glow.
       boxShadow: {
-        glow: "var(--shadow-glow)",
+        sm: "0 1px 2px 0 rgb(0 0 0 / 0.28)",
+        DEFAULT: "0 1px 3px 0 rgb(0 0 0 / 0.30)",
+        md: "0 2px 8px -2px rgb(0 0 0 / 0.34)",
+        lg: "0 6px 20px -8px rgb(0 0 0 / 0.42)",
+        xl: "0 14px 36px -14px rgb(0 0 0 / 0.50)",
       },
       keyframes: {
         "accordion-down": {

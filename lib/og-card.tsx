@@ -4,10 +4,10 @@ export const OG_SIZE = { width: 1200, height: 630 }
 export const OG_CONTENT_TYPE = 'image/png'
 
 // Theme tokens mirrored from app/globals.css so cards match the site.
-const BACKGROUND = 'rgb(18, 16, 14)'
-const FOREGROUND = 'rgb(245, 238, 226)'
+const BACKGROUND = 'rgb(17, 24, 39)'
+const FOREGROUND = 'rgb(249, 250, 251)'
 const PRIMARY = 'rgb(232, 165, 64)'
-const MUTED = 'rgb(160, 152, 140)'
+const MUTED = 'rgb(148, 163, 184)'
 
 type OgCardProps = {
   /** First headline line, rendered in the foreground colour. */
