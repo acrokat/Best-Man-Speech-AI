@@ -6,13 +6,24 @@ import { CheckCircle, XCircle, Mic, Star, PartyPopper, Users, Clock, Trophy } fr
 import JsonLd from '@/components/JsonLd';
 import FaqSection from '@/components/FaqSection';
 import ArticleDates from '@/components/ArticleDates';
-import { howToSchema, articleSchema, breadcrumbSchema, faqSchema } from '@/lib/schema';
+import {
+  howToSchema,
+  articleSchema,
+  breadcrumbSchema,
+  faqSchema,
+  definedTermSchema,
+  BACHELOR_PARTY_SPEECH_TERM,
+  BACHELOR_PARTY_SPEECH_TERM_ID,
+} from '@/lib/schema';
+import { guidePageSchema } from '@/lib/page-schema';
 import { bachelorFaqs } from '@/lib/faqs';
 import { contentDates } from '@/lib/content-dates';
 
+// Shortened from "Bachelor Party Speech Guide: Funny Tips & Examples", which
+// hit 75 characters once the template suffix was appended and truncated.
 export const metadata: Metadata = {
-  title: 'Bachelor Party Speech Guide: Funny Tips & Examples',
-  description: 'Learn how to write a hilarious and memorable bachelor party speech or toast. Get tips for best men, funny one-liners, and examples that honor the groom.',
+  title: 'Bachelor Party Speech: Tips & Examples',
+  description: 'How to write a bachelor party speech or toast that lands: a four-step plan, how far the roasting can go, when to give it, and a full worked example.',
   keywords: 'bachelor party speech, bachelor party toast, write a bachelor party speech, funny bachelor party speech, best man bachelor party speech, speech for bachelor party',
   openGraph: {
     title: 'How to Write a Killer Bachelor Party Speech',
@@ -22,7 +33,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Bachelor Party Speech Guide: Funny Tips & Examples',
+    title: 'Bachelor Party Speech: Tips & Examples',
     description: 'Tips, a four-step plan and a full worked example for the ninety-second toast — plus what changes for the wedding speech.',
   },
   alternates: {
@@ -77,6 +88,18 @@ const writingSteps = [
 export default function BachelorPartySpeechPage(): JSX.Element {
   return (
     <div className="min-h-screen bg-background">
+      {/* This page is the one that defines "bachelor party speech" in visible
+          copy, so it owns that term rather than the best man speech one. */}
+      <JsonLd
+        data={guidePageSchema({
+          path: '/bachelor-party-speech',
+          name: 'How to Write a Bachelor Party Speech',
+          description:
+            'How to write a bachelor party speech: a four-step plan, how far the roasting can go, when to speak, and a worked example.',
+          aboutId: BACHELOR_PARTY_SPEECH_TERM_ID,
+        })}
+      />
+      <JsonLd data={definedTermSchema(BACHELOR_PARTY_SPEECH_TERM)} />
       <JsonLd
         data={howToSchema({
           name: 'How to Write a Killer Bachelor Party Speech',
@@ -84,6 +107,7 @@ export default function BachelorPartySpeechPage(): JSX.Element {
             'A four-step plan for writing a funny, memorable bachelor party toast that roasts and honours the groom-to-be.',
           path: '/bachelor-party-speech',
           totalTime: 'PT1H',
+          aboutId: BACHELOR_PARTY_SPEECH_TERM_ID,
           // Derived from writingSteps so the markup cannot drift from the page.
           steps: writingSteps.map(({ title, description }) => ({ title, description })),
         })}
@@ -96,6 +120,7 @@ export default function BachelorPartySpeechPage(): JSX.Element {
           path: '/bachelor-party-speech',
           datePublished: contentDates['/bachelor-party-speech'].published,
           dateModified: contentDates['/bachelor-party-speech'].updated,
+          aboutId: BACHELOR_PARTY_SPEECH_TERM_ID,
         })}
       />
       <JsonLd

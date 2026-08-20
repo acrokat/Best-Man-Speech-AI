@@ -7,6 +7,7 @@ import JsonLd from '@/components/JsonLd';
 import FaqSection from '@/components/FaqSection';
 import ArticleDates from '@/components/ArticleDates';
 import { howToSchema, articleSchema, breadcrumbSchema, faqSchema } from '@/lib/schema';
+import { guidePageSchema } from '@/lib/page-schema';
 import { funnyFaqs } from '@/lib/faqs';
 import { contentDates } from '@/lib/content-dates';
 
@@ -132,6 +133,14 @@ const roastTests = [
 export default function FunnyBestManSpeechPage(): JSX.Element {
   return (
     <div className="min-h-screen bg-background">
+      <JsonLd
+        data={guidePageSchema({
+          path: '/funny-best-man-speech',
+          name: 'How to Write a Funny Best Man Speech',
+          description:
+            'How to write a funny best man speech that actually lands — where the laughs come from, the jokes that always die, how far to roast him, and a full example.',
+        })}
+      />
       <JsonLd
         data={howToSchema({
           name: 'How to Write a Funny Best Man Speech',

@@ -7,6 +7,7 @@ import JsonLd from '@/components/JsonLd';
 import FaqSection from '@/components/FaqSection';
 import ArticleDates from '@/components/ArticleDates';
 import { howToSchema, articleSchema, breadcrumbSchema, faqSchema } from '@/lib/schema';
+import { guidePageSchema } from '@/lib/page-schema';
 import { bestFriendFaqs } from '@/lib/faqs';
 import { contentDates } from '@/lib/content-dates';
 
@@ -114,6 +115,14 @@ const friendTypes = [
 export default function BestManSpeechForBestFriendPage(): JSX.Element {
   return (
     <div className="min-h-screen bg-background">
+      <JsonLd
+        data={guidePageSchema({
+          path: '/best-man-speech-for-best-friend',
+          name: 'Best Man Speech for Your Best Friend',
+          description:
+            'How to write a best man speech for your best friend — choosing one story out of twenty years, translating inside jokes, and a full worked example.',
+        })}
+      />
       <JsonLd
         data={howToSchema({
           name: 'How to Write a Best Man Speech for Your Best Friend',

@@ -8,6 +8,7 @@ import { ScrollProvider } from '@/components/form/ScrollContext';
 import JsonLd from '@/components/JsonLd';
 import FaqSection from '@/components/FaqSection';
 import { softwareApplicationSchema, breadcrumbSchema, faqSchema } from '@/lib/schema';
+import { appPageSchema } from '@/lib/page-schema';
 import { generatorFaqs } from '@/lib/faqs';
 
 // H1 and title both carry the exact head term. Title stays under ~39 chars so
@@ -100,6 +101,15 @@ const formQuestions = [
 export default function BestManSpeechGeneratorPage(): JSX.Element {
   return (
     <ScrollProvider>
+      <JsonLd
+        data={appPageSchema({
+          path: '/best-man-speech-generator',
+          name: 'Best Man Speech Generator',
+          description:
+            'Free best man speech generator. Answer 7 questions about the groom and get a personalized speech in under a minute. No signup, no email, PDF download included.',
+          hasFaq: true,
+        })}
+      />
       <JsonLd data={softwareApplicationSchema()} />
       <JsonLd
         data={breadcrumbSchema([
