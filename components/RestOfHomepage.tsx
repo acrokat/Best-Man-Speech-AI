@@ -102,18 +102,18 @@ const RestOfHomepage = () => {
   }
   
   const PricingTier: React.FC<PricingTierProps> = ({ title, originalPrice, features, buttonText, highlighted = false }) => (
-    <div className={`bg-card p-6 rounded-2xl flex-1 border ${highlighted ? 'border-primary/50 stage-ring' : 'border-border/60'}`}>
-      <div className="flex items-center justify-between mb-4">
-        <h3 className="font-display text-xl font-medium">{title}</h3>
-        <div className="flex items-center bg-primary/15 text-primary px-3 py-1 rounded-full">
+    <div className={`flex-1 rounded-2xl border bg-card p-6 sm:p-8 ${highlighted ? 'border-primary/40' : 'border-border/60'}`}>
+      <div className="mb-5 flex items-center justify-between gap-3">
+        <h3 className="font-display text-lg font-medium">{title}</h3>
+        <div className="flex items-center rounded-full bg-primary/12 px-3 py-1 text-primary">
           <span className="text-sm font-semibold">Now Free!</span>
         </div>
       </div>
-      <div className="flex items-center justify-center mb-4">
-        <span className="text-muted-foreground/70 line-through text-lg mr-2">{originalPrice}</span>
+      <div className="mb-6 flex items-baseline justify-center gap-2">
+        <span className="mr-2 text-lg text-muted-foreground/60 line-through">{originalPrice}</span>
         <span className="font-display text-3xl font-medium text-primary">$0</span>
       </div>
-      <ul className="mb-6 space-y-2">
+      <ul className="mb-8 space-y-2.5">
         {features.map((feature, index) => (
           <li key={index} className="flex items-center text-sm">
             {feature.included ? (
@@ -126,7 +126,7 @@ const RestOfHomepage = () => {
         ))}
       </ul>
       <a href="/creator#start">
-        <Button size="sm" className={`w-full transition-all duration-300 ${highlighted ? 'bg-primary hover:bg-primary/90 text-primary-foreground' : 'bg-secondary text-secondary-foreground hover:bg-secondary/80'}`}>
+        <Button variant={highlighted ? 'default' : 'secondary'} className="w-full">
           {buttonText}
         </Button>
       </a>
@@ -134,7 +134,7 @@ const RestOfHomepage = () => {
   );
 
   const SectionEyebrow: React.FC<{ children: React.ReactNode }> = ({ children }) => (
-    <span className="block text-center text-xs font-semibold uppercase tracking-[0.25em] text-primary mb-3">
+    <span className="mb-4 block text-center text-xs font-semibold uppercase tracking-[0.2em] text-primary">
       {children}
     </span>
   );
@@ -145,21 +145,21 @@ const RestOfHomepage = () => {
   return (
     <div className="bg-background">
       {/* How It Works Section */}
-      <section id="how-it-works" ref={howItWorksRef} className="py-24">
+      <section id="how-it-works" ref={howItWorksRef} className="py-20 sm:py-24">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
           <SectionEyebrow>The Playbill</SectionEyebrow>
-          <h2 className="font-display text-3xl sm:text-4xl font-medium text-foreground text-center mb-4">How It Works</h2>
+          <h2 className="font-display text-2xl sm:text-3xl font-medium tracking-tight text-foreground text-center mb-4">How It Works</h2>
           {/* Keyword-anchored link to the generator landing page. The homepage
               carries the most authority on this site, so this is the strongest
               internal signal available for that head term. */}
-          <p className="text-center text-muted-foreground mb-16">
+          <p className="mx-auto mb-14 max-w-2xl text-center leading-relaxed text-muted-foreground">
             Three steps, about five minutes. See the full{' '}
             <Link href="/best-man-speech-generator" className="text-primary hover:underline">
               best man speech generator
             </Link>{' '}
             — what it asks, what it returns, and an example of the output.
           </p>
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-8">
+          <div className="grid grid-cols-1 gap-6 md:grid-cols-3">
             {howItWorks.map((step, index) => (
               <motion.div
                 key={index}
@@ -167,22 +167,22 @@ const RestOfHomepage = () => {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.5, delay: index * 0.15 }}
-                className="relative bg-card border border-border/60 rounded-2xl p-8 overflow-hidden"
+                className="relative overflow-hidden rounded-2xl border border-border/60 bg-card p-6 sm:p-8"
               >
-                <span className="absolute -top-4 -right-2 font-display text-8xl font-medium text-primary/10 select-none">
+                <span className="pointer-events-none absolute right-5 top-4 select-none font-display text-6xl font-medium leading-none text-foreground/[0.07]">
                   {step.step}
                 </span>
                 <div className="relative">
-                  <div className="text-xs font-semibold uppercase tracking-[0.2em] text-primary mb-4">{acts[index]}</div>
+                  <div className="mb-4 text-xs font-semibold uppercase tracking-[0.2em] text-primary">{acts[index]}</div>
                   <h3 className="font-display text-xl font-medium mb-2">{step.title}</h3>
                   <p className="text-muted-foreground">{step.description}</p>
                 </div>
               </motion.div>
             ))}
           </div>
-          <div className="text-center mt-16">
+          <div className="mt-14 text-center">
             <a href="/creator#start">
-              <Button size="lg" className="bg-primary hover:bg-primary/90 text-primary-foreground stage-ring rounded-full px-8 transition-all duration-300 hover:scale-105">
+              <Button size="lg" className="px-8">
                 Try It Free
               </Button>
             </a>
@@ -191,11 +191,11 @@ const RestOfHomepage = () => {
       </section>
 
       {/* Testimonials Section */}
-      <section id="testimonials" ref={testimonialsRef} className="py-24 bg-card/40 border-y border-border/60">
+      <section id="testimonials" ref={testimonialsRef} className="border-y border-border/60 bg-card/40 py-20 sm:py-24">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
           <SectionEyebrow>Reviews From The Wings</SectionEyebrow>
-          <h2 className="font-display text-3xl sm:text-4xl font-medium text-foreground text-center mb-16">What Best Men Are Saying</h2>
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-8">
+          <h2 className="font-display text-2xl sm:text-3xl font-medium tracking-tight text-foreground text-center mb-12">What Best Men Are Saying</h2>
+          <div className="grid grid-cols-1 gap-6 md:grid-cols-2">
             {testimonials.map((testimonial, index) => (
               <motion.div
                 key={index}
@@ -203,10 +203,10 @@ const RestOfHomepage = () => {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.5 }}
-                className="relative bg-card border border-border/60 rounded-2xl p-8"
+                className="relative rounded-2xl border border-border/60 bg-card p-6 sm:p-8"
               >
-                <span className="font-display text-6xl text-primary/25 leading-none">&ldquo;</span>
-                <p className="text-lg -mt-4 mb-6 text-foreground">{testimonial.quote}</p>
+                <span className="font-display text-5xl leading-none text-primary/30">&ldquo;</span>
+                <p className="-mt-3 mb-6 text-lg leading-relaxed text-foreground">{testimonial.quote}</p>
                 <div className="font-semibold">{testimonial.name}</div>
                 <div className="text-primary text-sm">{testimonial.role}</div>
               </motion.div>
@@ -216,10 +216,10 @@ const RestOfHomepage = () => {
       </section>
 
       {/* Benefits Section */}
-      <section id="tips" ref={tipsRef} className="py-24">
+      <section id="tips" ref={tipsRef} className="py-20 sm:py-24">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
           <SectionEyebrow>Why This, Not ChatGPT</SectionEyebrow>
-          <h2 className="font-display text-3xl sm:text-4xl font-medium text-foreground text-center mb-16">Why Choose BestManAI?</h2>
+          <h2 className="font-display text-2xl sm:text-3xl font-medium tracking-tight text-foreground text-center mb-12">Why Choose BestManAI?</h2>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
             {benefits.map((benefit, index) => (
               <motion.div
@@ -228,7 +228,7 @@ const RestOfHomepage = () => {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.5, delay: index * 0.1 }}
-                className="bg-card border border-border/60 rounded-2xl p-6 hover:border-primary/40 transition-colors"
+                className="rounded-2xl border border-border/60 bg-card p-6 transition-colors hover:border-primary/40"
               >
                 <div className="mb-4 inline-flex items-center justify-center w-12 h-12 rounded-full bg-primary/10">
                   {benefit.icon}
@@ -242,21 +242,21 @@ const RestOfHomepage = () => {
       </section>
 
       {/* Sample Output Section */}
-      <section className="py-24 bg-card/40 border-y border-border/60">
+      <section className="border-y border-border/60 bg-card/40 py-20 sm:py-24">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
           <SectionEyebrow>A Line From The Cue Card</SectionEyebrow>
-          <h2 className="font-display text-3xl sm:text-4xl font-medium text-foreground text-center mb-16">See BestManAI in Action</h2>
-          <div className="relative bg-card border border-border/60 rounded-2xl p-8 stage-ring">
-            <div className="absolute top-0 left-8 -translate-y-1/2 bg-primary text-primary-foreground text-xs font-semibold uppercase tracking-[0.15em] px-4 py-1 rounded-full">
+          <h2 className="font-display text-2xl sm:text-3xl font-medium tracking-tight text-foreground text-center mb-12">See BestManAI in Action</h2>
+          <div className="relative bg-card border border-border/60 rounded-2xl p-6 sm:p-8">
+            <div className="absolute -top-3 left-6 rounded-full bg-primary px-4 py-1 text-xs font-semibold uppercase tracking-[0.15em] text-primary-foreground">
               Example Speech Intro
             </div>
             <p className="text-foreground italic leading-relaxed">
               &ldquo;Good evening everyone! I can’t believe this night is finally here.<br /> <br /> My name is Michael, and while Jake and I have no brothers I like to consider us unofficial ones.<br /> <br />I’m also an amateur fortune teller. Years ago, I predicted that Jake would marry someone way out of his league. Emily, thank you for proving me correct...&rdquo;
             </p>
           </div>
-          <div className="text-center mt-10">
+          <div className="mt-10 text-center">
             <a href="/creator#start">
-              <Button size="lg" className="bg-primary hover:bg-primary/90 text-primary-foreground stage-ring rounded-full px-8 transition-all duration-300 hover:scale-105">
+              <Button size="lg" className="px-8">
                 Generate Your Custom Intro Now For Free
               </Button>
             </a>
@@ -266,10 +266,10 @@ const RestOfHomepage = () => {
 
 
       {/* Pricing Section */}
-      <section className="py-24">
+      <section className="py-20 sm:py-24">
         <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
           <SectionEyebrow>Box Office</SectionEyebrow>
-          <h2 className="font-display text-3xl sm:text-4xl font-medium text-foreground text-center mb-16">Simple, Transparent Pricing</h2>
+          <h2 className="font-display text-2xl sm:text-3xl font-medium tracking-tight text-foreground text-center mb-12">Simple, Transparent Pricing</h2>
           <div className="flex justify-center">
             <div className="w-full max-w-sm">
               <PricingTier
@@ -291,10 +291,10 @@ const RestOfHomepage = () => {
 
 
       {/* FAQ Section */}
-      <section className="py-24 bg-card/40 border-y border-border/60">
+      <section className="border-y border-border/60 bg-card/40 py-20 sm:py-24">
         <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
           <SectionEyebrow>Before The Curtain Rises</SectionEyebrow>
-          <h2 className="font-display text-3xl sm:text-4xl font-medium text-foreground text-center mb-16">Frequently Asked Questions</h2>
+          <h2 className="font-display text-2xl sm:text-3xl font-medium tracking-tight text-foreground text-center mb-12">Frequently Asked Questions</h2>
           <div className="space-y-4">
             {faqs.map((faq, index) => (
               <motion.div
@@ -303,7 +303,7 @@ const RestOfHomepage = () => {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.5, delay: index * 0.06 }}
-                className="bg-card border border-border/60 rounded-xl p-6"
+                className="rounded-2xl border border-border/60 bg-card p-6"
               >
                 <h3 className="font-display text-lg font-medium mb-2 text-foreground">{faq.question}</h3>
                 <p className="text-muted-foreground">{faq.answer}</p>
@@ -314,12 +314,12 @@ const RestOfHomepage = () => {
       </section>
 
       {/* Final CTA Section */}
-      <section className="relative py-28 stage-spotlight overflow-hidden">
+      <section className="relative overflow-hidden stage-spotlight py-24 sm:py-32">
         <div className="relative max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <h2 className="font-display text-3xl sm:text-4xl font-medium text-foreground mb-4 glow-text">Ready to Craft Your Legendary Speech?</h2>
-          <p className="text-lg text-muted-foreground mb-8">Join other best men who have delivered unforgettable speeches with BestManSpeechAI.</p>
+          <h2 className="font-display text-2xl sm:text-3xl font-medium tracking-tight text-foreground mb-4">Ready to Craft Your Legendary Speech?</h2>
+          <p className="mx-auto mb-10 max-w-xl text-lg leading-relaxed text-muted-foreground">Join other best men who have delivered unforgettable speeches with BestManSpeechAI.</p>
           <a href="/creator#start">
-            <Button size="lg" className="bg-primary hover:bg-primary/90 text-primary-foreground stage-ring rounded-full px-8 transition-all duration-300 hover:scale-105">
+            <Button size="lg" className="px-8">
               Start Your Speech Now
             </Button>
           </a>

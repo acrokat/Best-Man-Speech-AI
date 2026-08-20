@@ -34,7 +34,7 @@ const BestManSpeechTips = () => {
   ];
 
   return (
-    <div className="min-h-screen bg-background py-24 px-4 sm:px-6 lg:px-8">
+    <div className="min-h-screen bg-background px-4 sm:px-6 lg:px-8 py-20 sm:py-28">
       <JsonLd
         data={breadcrumbSchema([
           { name: 'Home', path: '/' },
@@ -43,24 +43,24 @@ const BestManSpeechTips = () => {
       />
       <JsonLd data={faqSchema(tipsFaqs, '/tips')} />
       <div className="max-w-4xl mx-auto">
-        <h1 className="font-display text-4xl sm:text-5xl font-medium text-foreground mb-4 text-center glow-text">Best Man Speech Tips</h1>
+        <h1 className="font-display text-4xl sm:text-5xl font-medium tracking-tight leading-tight text-foreground mb-4 text-center">Best Man Speech Tips</h1>
         <div className="text-center mb-10">
           <ArticleDates path="/tips" />
         </div>
 
         <div className="bg-card border border-border/60 rounded-2xl overflow-hidden mb-8">
-          <div className="px-6 py-8">
+          <div className="p-6 sm:p-8">
             <p className="text-lg mb-6 text-muted-foreground">Crafting the perfect best man speech can be challenging, but with these tips and the help of Best Man Speech AI, you&apos;ll deliver a memorable and heartfelt speech that will have everyone smiling (and maybe shedding a tear or two).</p>
 
             <Link href="/creator#start">
-              <Button className="w-full mb-8 bg-primary hover:bg-primary/90 text-primary-foreground rounded-full transition-all duration-300 transform hover:scale-105">
+              <Button className="mb-8 w-full sm:w-auto">
                 Get Started with Best Man Speech AI
               </Button>
             </Link>
 
             <div className="grid md:grid-cols-2 gap-8">
               <div>
-                <h2 className="font-display text-2xl font-medium text-primary mb-4">Do:</h2>
+                <h2 className="font-display text-xl font-medium tracking-tight text-primary mb-4">Do:</h2>
                 <ul className="space-y-4">
                   {dos.map((item, index) => (
                     <li key={index} className="flex items-start">
@@ -71,7 +71,7 @@ const BestManSpeechTips = () => {
                 </ul>
               </div>
               <div>
-                <h2 className="font-display text-2xl font-medium text-destructive mb-4">Don&apos;t:</h2>
+                <h2 className="font-display text-xl font-medium tracking-tight text-destructive mb-4">Don&apos;t:</h2>
                 <ul className="space-y-4">
                   {donts.map((item, index) => (
                     <li key={index} className="flex items-start">
@@ -86,8 +86,8 @@ const BestManSpeechTips = () => {
         </div>
 
         <div className="bg-card border border-border/60 rounded-2xl overflow-hidden">
-          <div className="px-6 py-8">
-            <h2 className="font-display text-2xl font-medium text-foreground mb-4">How Best Man Speech AI Can Help</h2>
+          <div className="p-6 sm:p-8">
+            <h2 className="font-display text-xl font-medium tracking-tight text-foreground mb-4">How Best Man Speech AI Can Help</h2>
             <p className="mb-4 text-muted-foreground">Struggling to put these tips into practice? Best Man Speech AI is here to assist you every step of the way:</p>
             <ul className="list-disc list-inside space-y-2 mb-6 text-muted-foreground">
               <li>Generate personalized speech outlines based on your relationship with the groom</li>
@@ -98,7 +98,7 @@ const BestManSpeechTips = () => {
             </ul>
             <p className="mb-6 text-muted-foreground">With Best Man Speech AI, you&apos;ll have the confidence to deliver a speech that&apos;s memorable for all the right reasons.</p>
             <Link href="/creator#start">
-              <Button className="w-full bg-primary hover:bg-primary/90 text-primary-foreground rounded-full transition-all duration-300 transform hover:scale-105">
+              <Button className="w-full sm:w-auto">
                 Create Your Perfect Speech Now
               </Button>
             </Link>
@@ -108,8 +108,8 @@ const BestManSpeechTips = () => {
         {/* Tables are disproportionately extracted by AI search engines, and
             the site previously had none. This is genuinely useful reference
             data rather than a table for its own sake. */}
-        <div className="bg-card border border-border/60 rounded-2xl px-6 py-8 mt-8">
-          <h2 className="font-display text-2xl font-medium text-foreground mb-4">How long should each wedding speech be?</h2>
+        <div className="bg-card border border-border/60 rounded-2xl p-6 sm:p-8 mt-8">
+          <h2 className="font-display text-xl font-medium tracking-tight text-foreground mb-4">How long should each wedding speech be?</h2>
           <div className="overflow-x-auto">
             <table className="w-full text-sm text-left border-collapse">
               <thead>
@@ -156,8 +156,8 @@ const BestManSpeechTips = () => {
 
         <FaqSection items={tipsFaqs} title="Best Man Speech Questions" />
 
-        <div className="bg-card border border-border/60 rounded-2xl px-6 py-8">
-          <h2 className="font-display text-2xl font-medium text-foreground mb-4">Keep reading</h2>
+        <div className="bg-card border border-border/60 rounded-2xl p-6 sm:p-8">
+          <h2 className="font-display text-xl font-medium tracking-tight text-foreground mb-4">Keep reading</h2>
           <ul className="list-disc list-inside space-y-2 text-muted-foreground">
             <li>
               Want the full process rather than a checklist? Read our{' '}

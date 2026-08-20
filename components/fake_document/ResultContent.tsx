@@ -85,7 +85,7 @@ export const ResultContent: React.FC<ResultContentProps> = ({ results }) => {
         <motion.h1
           initial={{ y: -20 }}
           animate={{ y: 0 }}
-          className="font-display text-2xl sm:text-3xl font-bold mb-4 sm:mb-6 text-center text-foreground"
+          className="mb-6 text-center font-display text-2xl sm:text-3xl font-medium tracking-tight text-foreground"
         >
           Best Man Speech
         </motion.h1>
@@ -97,7 +97,7 @@ export const ResultContent: React.FC<ResultContentProps> = ({ results }) => {
             transition={{ duration: 0.5 }}
             className="w-full mb-6"
           >
-            <p className="text-primary font-semibold mb-4 text-center">
+            <p className="mb-4 text-center font-medium text-primary">
               You&apos;ve unlocked your full speech!
             </p>
             <div className="flex flex-col sm:flex-row justify-center items-center gap-3">

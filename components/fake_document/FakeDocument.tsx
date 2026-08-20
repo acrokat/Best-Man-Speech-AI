@@ -51,7 +51,7 @@ const FakeDocument: React.FC<FakeDocumentProps> = ({ progress, formStage, questi
             <div className="absolute bottom-4 right-4">
               <TypingIndicator isTyping={isTyping} />
             </div>
-            <div className="absolute bottom-4 left-4 text-sm text-muted-foreground">
+            <div className="absolute bottom-4 left-4 text-xs text-muted-foreground">
               Words: {totalWords}
             </div>
           </>
@@ -62,9 +62,9 @@ const FakeDocument: React.FC<FakeDocumentProps> = ({ progress, formStage, questi
   return (
     <Card
       data-speech-document
-      className="w-full max-w-4xl mx-auto bg-card shadow-xl border border-border/60 stage-ring overflow-hidden"
+      className="w-full max-w-4xl mx-auto bg-card border border-border/60 shadow-xl overflow-hidden"
     >
-      <div className={`flex flex-col relative ${isResults ? '' : 'lg:h-[800px]'}`}>
+      <div className={`relative flex flex-col ${isResults ? '' : 'min-h-[380px] lg:h-[800px]'}`}>
         <DocumentHeader />
         <div className={`flex-grow ${isResults ? '' : 'md:overflow-hidden overflow-y-scroll'}`}>
           <div className={`flex ${isResults ? '' : 'h-full'}`}>
@@ -75,20 +75,20 @@ const FakeDocument: React.FC<FakeDocumentProps> = ({ progress, formStage, questi
         </div>
         {formStage === 'form' && (
           <div className="pointer-events-none absolute inset-0 flex items-center justify-center p-6">
-            <div className="max-w-xs rounded-xl border border-border/60 bg-card/95 px-6 py-5 text-center shadow-lg backdrop-blur-sm">
+            <div className="max-w-xs rounded-2xl border border-border/60 bg-card/95 p-6 text-center shadow-lg backdrop-blur-sm">
               <Lock size={20} className="mx-auto mb-3 text-primary" />
-              <p className="font-display text-lg font-medium text-foreground">
+              <p className="font-display text-lg font-medium tracking-tight text-foreground">
                 {questionsRemaining > 0
                   ? `Answer ${questionsRemaining} more ${questionsRemaining === 1 ? 'question' : 'questions'} to reveal your speech`
                   : 'Your speech is ready to write'}
               </p>
-              <p className="mt-2 text-sm text-muted-foreground">
+              <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
                 It&apos;s being written as you go.
               </p>
             </div>
           </div>
         )}
-        <div className="h-6 bg-muted border-t border-border flex items-center justify-between px-4 text-xs text-muted-foreground">
+        <div className="flex h-7 items-center justify-between border-t border-border/60 bg-muted px-4 text-xs text-muted-foreground">
           <span>Page 1 of 1</span>
           <span>English (US)</span>
           <span><TextCursor size={12} className="inline mr-1" /> Editing</span>

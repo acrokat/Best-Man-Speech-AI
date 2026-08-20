@@ -7,41 +7,41 @@ export const metadata: Metadata = {
 
 const TermsAndConditions = () => {
   return (
-    <div className="min-h-screen bg-background py-24 px-4 sm:px-6 lg:px-8">
+    <div className="min-h-screen bg-background px-4 sm:px-6 lg:px-8 py-20 sm:py-28">
       <div className="max-w-3xl mx-auto bg-card border border-border/60 rounded-2xl overflow-hidden">
         <div className="px-4 py-8 sm:p-10">
-          <h1 className="font-display text-3xl font-medium text-foreground mb-8">Terms and Conditions for Best Man Speech AI</h1>
+          <h1 className="font-display text-2xl sm:text-3xl font-medium tracking-tight text-foreground mb-8">Terms and Conditions for Best Man Speech AI</h1>
           <div className="space-y-8">
             <section>
-              <h2 className="font-display text-xl font-medium text-foreground mb-4">1. Acceptance of Terms</h2>
+              <h2 className="font-display text-lg font-medium text-foreground mb-3">1. Acceptance of Terms</h2>
               <p className="text-muted-foreground leading-relaxed">
                 By accessing and using Best Man Speech AI (&quot;the Service&quot;), provided by Best Man Speech AI (&quot;we&quot;, &quot;us&quot;, &quot;our&quot;), you agree to comply with and be bound by these terms and conditions. If you do not agree to these terms, please do not use the Service.
               </p>
             </section>
 
             <section>
-              <h2 className="font-display text-xl font-medium text-foreground mb-4">2. Changes to Terms</h2>
+              <h2 className="font-display text-lg font-medium text-foreground mb-3">2. Changes to Terms</h2>
               <p className="text-muted-foreground leading-relaxed">
                 We reserve the right to change, modify, or revise these terms and conditions at any time. The continued use of the Service following the posting of any changes to the terms constitutes acceptance of those changes.
               </p>
             </section>
 
             <section>
-              <h2 className="font-display text-xl font-medium text-foreground mb-4">3. Description of Service</h2>
+              <h2 className="font-display text-lg font-medium text-foreground mb-3">3. Description of Service</h2>
               <p className="text-muted-foreground leading-relaxed">
                 Best Man Speech AI is a speech generation service that utilizes Large Language Models (LLMs) provided by third-party services to process user inputs and create personalized best man speeches. The Service does not store user inputs or generated speeches but does collect and store analytics data related to usage.
               </p>
             </section>
 
             <section>
-              <h2 className="font-display text-xl font-medium text-foreground mb-4">4. Service Pricing</h2>
+              <h2 className="font-display text-lg font-medium text-foreground mb-3">4. Service Pricing</h2>
               <p className="text-muted-foreground leading-relaxed">
                 The Service is currently offered free of charge to all users. However, we reserve the right to implement fees or change our pricing structure at any time. We will provide reasonable notice of any pricing changes before they take effect. Continued use of the Service after such changes constitutes acceptance of the new pricing terms.
               </p>
             </section>
 
             <section>
-              <h2 className="font-display text-xl font-medium text-foreground mb-4">5. Third-Party LLM Providers</h2>
+              <h2 className="font-display text-lg font-medium text-foreground mb-3">5. Third-Party LLM Providers</h2>
               <ul className="list-disc pl-6 text-muted-foreground leading-relaxed space-y-2">
                 <li>Our Service utilizes LLMs from various third-party provider, Gemini, who maintain their own Terms of Service and Privacy Policies</li>
                 <li>By using our Service, you also agree to comply with the Terms of Service and Privacy Policies of these third-party LLM providers</li>
@@ -49,7 +49,7 @@ const TermsAndConditions = () => {
             </section>
 
             <section>
-              <h2 className="font-display text-xl font-medium text-foreground mb-4">6. User Conduct</h2>
+              <h2 className="font-display text-lg font-medium text-foreground mb-3">6. User Conduct</h2>
               <p className="text-muted-foreground mb-4">Users agree not to use the Service to:</p>
               <ul className="list-disc pl-6 text-muted-foreground leading-relaxed space-y-2">
                 <li>Violate any laws or regulations</li>
@@ -60,7 +60,7 @@ const TermsAndConditions = () => {
             </section>
 
             <section>
-              <h2 className="font-display text-xl font-medium text-foreground mb-4">7. Privacy and Data Usage</h2>
+              <h2 className="font-display text-lg font-medium text-foreground mb-3">7. Privacy and Data Usage</h2>
               <ul className="list-disc pl-6 text-muted-foreground leading-relaxed space-y-2">
                 <li>We do not store user inputs or the speeches generated by the LLM</li>
                 <li>We do collect and store analytics data related to the usage of the Service to improve our offerings and user experience</li>
@@ -70,28 +70,28 @@ const TermsAndConditions = () => {
             </section>
 
             <section>
-              <h2 className="font-display text-xl font-medium text-foreground mb-4">8. Intellectual Property</h2>
+              <h2 className="font-display text-lg font-medium text-foreground mb-3">8. Intellectual Property</h2>
               <p className="text-muted-foreground leading-relaxed">
                 The Service, including its original content, features, and functionality, is owned by Best Man Speech AI and is protected by international copyright, trademark, patent, trade secret, and other intellectual property or proprietary rights laws.
               </p>
             </section>
 
             <section>
-              <h2 className="font-display text-xl font-medium text-foreground mb-4">9. User Content</h2>
+              <h2 className="font-display text-lg font-medium text-foreground mb-3">9. User Content</h2>
               <p className="text-muted-foreground leading-relaxed">
                 Users retain ownership of the content they submit to the Service. By using the Service, users grant us and our third-party LLM providers a non-exclusive, transferable, sub-licensable, royalty-free, and global license to use, store, and process the content solely for the purpose of providing the Service.
               </p>
             </section>
 
             <section>
-              <h2 className="font-display text-xl font-medium text-foreground mb-4">10. Limitation of Liability</h2>
+              <h2 className="font-display text-lg font-medium text-foreground mb-3">10. Limitation of Liability</h2>
               <p className="text-muted-foreground leading-relaxed">
                 To the maximum extent permitted by applicable law, Best Man Speech AI shall not be liable for any indirect, incidental, special, consequential, or punitive damages, or any loss of profits or revenues, whether incurred directly or indirectly, or any loss of data, use, goodwill, or other intangible losses resulting from your use or inability to use the Service. This includes any issues or damages arising from the use of third-party LLM providers.
               </p>
             </section>
 
             <section>
-              <h2 className="font-display text-xl font-medium text-foreground mb-4">11. Contact Information</h2>
+              <h2 className="font-display text-lg font-medium text-foreground mb-3">11. Contact Information</h2>
               <p className="text-muted-foreground leading-relaxed">
                 If you have any questions about these Terms, please contact us at <a href="mailto:help@bestmanspeechai.com" className="text-primary hover:text-primary/80">help@bestmanspeechai.com</a>.
               </p>

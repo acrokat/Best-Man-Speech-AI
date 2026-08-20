@@ -19,11 +19,11 @@ const QuestionPrompts: React.FC<QuestionPromptsProps> = ({ prompts, onSelect }) 
     animate={{ opacity: 1 }}
     transition={{ duration: 0.4, delay: 0.15 }}
   >
-    <div className="mb-2 flex items-center gap-1.5 text-xs font-medium uppercase tracking-wide text-muted-foreground">
+    <div className="mb-2.5 flex items-center gap-1.5 text-xs font-semibold uppercase tracking-[0.14em] text-muted-foreground">
       <Lightbulb size={13} />
       <span>Stuck? Tap one to start</span>
     </div>
-    <ul className="flex flex-wrap gap-1.5">
+    <ul className="flex flex-wrap gap-2">
       {prompts.map((prompt) => (
         <li key={prompt}>
           <motion.button
@@ -34,7 +34,7 @@ const QuestionPrompts: React.FC<QuestionPromptsProps> = ({ prompts, onSelect }) 
             onMouseDown={(event) => event.preventDefault()}
             whileHover={{ scale: 1.03 }}
             whileTap={{ scale: 0.97 }}
-            className="rounded-full border border-border bg-muted/40 px-2.5 py-1 text-xs text-muted-foreground transition-colors duration-200 hover:border-primary hover:bg-muted hover:text-foreground focus:outline-none focus-visible:ring-2 focus-visible:ring-primary/40"
+            className="rounded-full border border-border/60 bg-muted/40 px-3 py-1.5 text-xs text-muted-foreground transition-colors duration-200 hover:border-primary/50 hover:bg-muted hover:text-foreground focus:outline-none focus-visible:ring-2 focus-visible:ring-ring/50"
           >
             {prompt}
           </motion.button>

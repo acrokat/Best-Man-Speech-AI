@@ -7,7 +7,7 @@ export const DocumentContent: React.FC<{ displayedText: TypedText; isTyping: boo
   <div className="font-sans text-base leading-relaxed h-full relative">
     <div className="h-full">
       {displayedText.title && (
-        <h1 className="font-display text-3xl font-medium mb-6 text-center text-foreground">
+        <h1 className="mb-6 text-center font-display text-2xl sm:text-3xl font-medium tracking-tight text-foreground">
           {displayedText.title}
         </h1>
       )}

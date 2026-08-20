@@ -1,4 +1,4 @@
-import React, { useEffect, useRef } from 'react';
+import React, { useEffect } from 'react';
 import { Button } from "@/components/ui/button";
 import { motion } from "framer-motion";
 import { ArrowLeft, ArrowRight, Loader2, Send } from 'lucide-react';
@@ -15,13 +15,12 @@ interface NavigationButtonsProps {
 }
 
 const NavigationButtons: React.FC<NavigationButtonsProps> = ({ onPrevious, onNext, onSkip, canSkip, isFirstStep, isLastStep, isSubmitting }) => {
+  // Kept deliberately small: a 5% jump under the cursor reads as a toy.
   const buttonVariants = {
-    hover: { scale: 1.05 },
-    tap: { scale: 0.95 }
+    hover: { scale: 1.02 },
+    tap: { scale: 0.98 }
   };
   const { scrollToForm } = useScroll();
-
-  const nextButtonRef = useRef<HTMLDivElement>(null);
 
   const combinedClick = () => {
     scrollToForm();
@@ -60,12 +59,6 @@ const NavigationButtons: React.FC<NavigationButtonsProps> = ({ onPrevious, onNex
         }
 
         onNext();
-        if (nextButtonRef.current) {
-          nextButtonRef.current.classList.add('glow');
-          setTimeout(() => {
-            nextButtonRef.current?.classList.remove('glow');
-          }, 1000); // Glow effect lasts for 1 second
-        }
       }
     };
 
@@ -79,7 +72,7 @@ const NavigationButtons: React.FC<NavigationButtonsProps> = ({ onPrevious, onNex
   return (
     // Skip gets its own line rather than sitting between Previous and Next:
     // three items in one row overflows a phone-width card and clips Next.
-    <div className="flex flex-col gap-2 mt-8">
+    <div className="mt-10 flex flex-col gap-3">
       {canSkip && (
         <div className="flex justify-center">
           <Button
@@ -100,24 +93,18 @@ const NavigationButtons: React.FC<NavigationButtonsProps> = ({ onPrevious, onNex
             onMouseDown={keepFocusInField}
             disabled={isFirstStep}
             variant="outline"
-            className="flex items-center space-x-2 bg-background text-primary border-primary hover:bg-muted transition-colors duration-300"
+            className="flex items-center space-x-2"
           >
             <ArrowLeft size={16} />
             <span>Previous</span>
           </Button>
         </motion.div>
-        <motion.div
-          ref={nextButtonRef}
-          variants={buttonVariants}
-          whileHover="hover"
-          whileTap="tap"
-          className="glow-container"
-        >
+        <motion.div variants={buttonVariants} whileHover="hover" whileTap="tap">
           <Button
             onClick={combinedClick}
             onMouseDown={keepFocusInField}
             disabled={isSubmitting}
-            className="flex items-center space-x-2 bg-primary text-primary-foreground hover:bg-primary/90 transition-colors duration-300"
+            className="flex items-center space-x-2"
           >
             {isSubmitting ? (
               <>

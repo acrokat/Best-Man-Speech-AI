@@ -105,21 +105,21 @@ export default function BachelorPartySpeechPage(): JSX.Element {
         ])}
       />
       <JsonLd data={faqSchema(bachelorFaqs, '/bachelor-party-speech')} />
-      <div className="container mx-auto px-4 py-24">
+      <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8 py-20 sm:py-24">
         {/* Header Section */}
         <div className="text-center mb-20">
           <PartyPopper className="w-16 h-16 text-primary mx-auto mb-6" />
-          <h1 className="font-display text-4xl md:text-6xl font-medium text-foreground mb-6 glow-text">
+          <h1 className="font-display text-4xl sm:text-5xl font-medium tracking-tight leading-tight text-foreground mb-6">
             How to Write a <span className="text-primary">Killer Bachelor Party Speech</span>
           </h1>
-          <p className="text-xl text-muted-foreground max-w-4xl mx-auto mb-6">
+          <p className="text-lg sm:text-xl text-muted-foreground leading-relaxed max-w-3xl mx-auto mb-8">
             The perfect bachelor party speech is a mix of a loving roast and a heartfelt toast.
             This guide will help you find that sweet spot between hilarious and heartfelt.
           </p>
 
           {/* Front-loaded, self-contained answer — see the note on the
               how-to-write-a-speech page for why this leads. */}
-          <div className="max-w-3xl mx-auto mb-6 text-left bg-card border border-border/60 rounded-2xl px-6 py-6">
+          <div className="max-w-3xl mx-auto mb-6 text-left bg-card border border-border/60 rounded-2xl p-6 sm:p-8">
             <p className="text-muted-foreground leading-relaxed">
               A bachelor party speech is a short toast given to the groom and his friends before the wedding,
               usually over dinner early in the evening while everyone is still coherent. It runs{' '}
@@ -172,13 +172,13 @@ export default function BachelorPartySpeechPage(): JSX.Element {
 
           {/* Do's and Don'ts Section */}
           <section className="mb-16">
-            <h2 className="font-display text-3xl font-medium text-center text-foreground mb-12">
+            <h2 className="font-display text-2xl sm:text-3xl font-medium tracking-tight text-center text-foreground mb-12">
               The Golden Rules of the Bachelor Party Toast
             </h2>
             <div className="grid md:grid-cols-2 gap-8">
               <Card className="bg-card border-primary/30">
                 <CardHeader className="bg-primary/10">
-                  <CardTitle className="font-display text-2xl font-medium text-primary flex items-center gap-3">
+                  <CardTitle className="font-display text-xl font-medium tracking-tight text-primary flex items-center gap-3">
                     <CheckCircle className="w-6 h-6" />
                     The Do&apos;s
                   </CardTitle>
@@ -197,7 +197,7 @@ export default function BachelorPartySpeechPage(): JSX.Element {
 
               <Card className="bg-card border-destructive/30">
                 <CardHeader className="bg-destructive/10">
-                  <CardTitle className="font-display text-2xl font-medium text-destructive flex items-center gap-3">
+                  <CardTitle className="font-display text-xl font-medium tracking-tight text-destructive flex items-center gap-3">
                     <XCircle className="w-6 h-6" />
                     The Don&apos;ts
                   </CardTitle>
@@ -218,7 +218,7 @@ export default function BachelorPartySpeechPage(): JSX.Element {
 
           {/* Step-by-Step Guide */}
           <section className="mb-16">
-            <h2 className="font-display text-3xl font-medium text-center text-foreground mb-12">
+            <h2 className="font-display text-2xl sm:text-3xl font-medium tracking-tight text-center text-foreground mb-12">
               Your 4-Step Plan to a Legendary Toast
             </h2>
             <div className="space-y-6">
@@ -233,7 +233,7 @@ export default function BachelorPartySpeechPage(): JSX.Element {
                         <step.icon className="w-6 h-6 text-primary mt-2" />
                       </div>
                       <div className="flex-1">
-                        <CardTitle className="font-display text-2xl font-medium mb-2 text-foreground">{step.title}</CardTitle>
+                        <CardTitle className="font-display text-xl font-medium tracking-tight text-foreground mb-2">{step.title}</CardTitle>
                         <CardDescription className="text-lg text-muted-foreground">{step.description}</CardDescription>
                       </div>
                     </div>
@@ -245,7 +245,7 @@ export default function BachelorPartySpeechPage(): JSX.Element {
 
           {/* Connection to Best Man Speech */}
           <section className="mb-16">
-            <h2 className="font-display text-3xl font-medium text-center text-foreground mb-8">
+            <h2 className="font-display text-2xl sm:text-3xl font-medium tracking-tight text-center text-foreground mb-10">
               From Bachelor Party Toast to Best Man Speech
             </h2>
             <Card className="bg-primary/10 border-primary/30">
@@ -284,7 +284,7 @@ export default function BachelorPartySpeechPage(): JSX.Element {
                     </Button>
                   </Link>
                   <Link href="/how-to-write-a-speech">
-                    <Button size="lg" variant="outline" className="border-primary text-primary hover:bg-primary hover:text-primary-foreground rounded-full">
+                    <Button size="lg" variant="outline" className="border-primary text-primary hover:bg-primary hover:text-primary-foreground">
                       Plan Your Wedding Speech
                     </Button>
                   </Link>
@@ -295,7 +295,7 @@ export default function BachelorPartySpeechPage(): JSX.Element {
 
           {/* Worked example */}
           <section className="mb-16">
-            <h2 className="font-display text-3xl font-medium text-center text-foreground mb-4">
+            <h2 className="font-display text-2xl sm:text-3xl font-medium tracking-tight text-center text-foreground mb-4">
               A Bachelor Party Speech Example
             </h2>
             <p className="text-muted-foreground text-center max-w-2xl mx-auto mb-8">
@@ -328,8 +328,8 @@ export default function BachelorPartySpeechPage(): JSX.Element {
                 </p>
               </CardContent>
             </Card>
-            <div className="mt-6 bg-muted p-6 rounded-lg max-w-3xl mx-auto">
-              <h3 className="font-display text-xl font-medium mb-3 text-foreground">What makes it land</h3>
+            <div className="mt-6 bg-muted p-6 sm:p-8 rounded-2xl max-w-3xl mx-auto">
+              <h3 className="font-display text-lg font-medium text-foreground mb-3">What makes it land</h3>
               <ul className="space-y-2 text-muted-foreground list-disc list-inside">
                 <li>It signals the length up front, so nobody is checking their watch.</li>
                 <li>One angle — he never admits he&apos;s lost — and one story that proves it.</li>
@@ -345,8 +345,8 @@ export default function BachelorPartySpeechPage(): JSX.Element {
           {/* Keep reading — this page was the only guide with no outbound links,
               so readers who finished it had nowhere to go but the back button. */}
           <section className="mb-16">
-            <div className="bg-card border border-border/60 rounded-2xl px-6 py-8">
-              <h2 className="font-display text-2xl font-medium text-foreground mb-4">Keep reading</h2>
+            <div className="bg-card border border-border/60 rounded-2xl p-6 sm:p-8">
+              <h2 className="font-display text-xl font-medium tracking-tight text-foreground mb-4">Keep reading</h2>
               <ul className="list-disc list-inside space-y-2 text-muted-foreground">
                 <li>
                   The material that is too much for the wedding belongs here — and the material that
@@ -398,17 +398,17 @@ export default function BachelorPartySpeechPage(): JSX.Element {
 
           {/* CTA Section */}
           <section className="text-center">
-            <Card className="bg-primary text-primary-foreground border-primary stage-ring">
+            <Card className="bg-primary text-primary-foreground border-primary">
               <CardContent className="pt-8 pb-8">
                 <Trophy className="w-12 h-12 mx-auto mb-4" />
-                <h2 className="font-display text-3xl font-medium mb-4">The Wedding Speech Is the Hard One</h2>
-                <p className="text-xl mb-8 opacity-90 max-w-2xl mx-auto">
+                <h2 className="font-display text-2xl sm:text-3xl font-medium tracking-tight mb-4">The Wedding Speech Is the Hard One</h2>
+                <p className="text-lg sm:text-xl leading-relaxed opacity-90 max-w-2xl mx-auto mb-8">
                   You have ninety seconds to fill this weekend and five minutes to fill on the day.
                   Answer a few questions about the groom and get a personalized best man speech draft
                   in minutes. Free, no signup.
                 </p>
                 <Link href="/creator#start">
-                  <Button size="lg" variant="secondary" className="bg-background text-primary hover:bg-background/90 rounded-full">
+                  <Button size="lg" variant="secondary" className="bg-background text-primary hover:bg-background/90">
                     Get Started for Free
                   </Button>
                 </Link>

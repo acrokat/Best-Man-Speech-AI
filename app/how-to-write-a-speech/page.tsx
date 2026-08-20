@@ -106,13 +106,13 @@ export default function HowToWriteABestManSpeechPage(): JSX.Element {
         ])}
       />
       <JsonLd data={faqSchema(howToFaqs, '/how-to-write-a-speech')} />
-      <div className="container mx-auto px-4 py-16">
+      <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8 py-20 sm:py-24">
         {/* Header Section */}
         <div className="text-center mb-16">
-          <h1 className="font-display text-4xl md:text-6xl font-medium text-foreground mb-6 glow-text">
+          <h1 className="font-display text-4xl sm:text-5xl font-medium tracking-tight leading-tight text-foreground mb-6">
             How to Write a <span className="text-primary">Great Best Man Speech</span>
           </h1>
-          <p className="text-xl text-muted-foreground max-w-3xl mx-auto mb-6">
+          <p className="text-lg sm:text-xl text-muted-foreground leading-relaxed max-w-3xl mx-auto mb-8">
             Being asked to be the best man is a huge honor. Our guide will walk you through writing a speech that&apos;s funny,
             heartfelt, and unforgettable—for all the right reasons.
           </p>
@@ -120,7 +120,7 @@ export default function HowToWriteABestManSpeechPage(): JSX.Element {
           {/* Front-loaded, self-contained answer. ~44% of AI citations come
               from the first 30% of a page, and the citable passage band is
               134-167 words — so the direct answer leads, before the cards. */}
-          <div className="max-w-3xl mx-auto mb-6 text-left bg-card border border-border/60 rounded-2xl px-6 py-6">
+          <div className="max-w-3xl mx-auto mb-6 text-left bg-card border border-border/60 rounded-2xl p-6 sm:p-8">
             <p className="text-muted-foreground leading-relaxed">
               A best man speech is a short toast, traditionally given at the wedding reception, in which the
               groom&apos;s closest friend or brother introduces himself, tells one or two stories about the groom,
@@ -160,13 +160,13 @@ export default function HowToWriteABestManSpeechPage(): JSX.Element {
 
         {/* Key Elements Section */}
         <section className="mb-16">
-          <h2 className="font-display text-3xl font-medium text-center mb-12 text-foreground">Key Elements of a Memorable Best Man Speech</h2>
+          <h2 className="font-display text-2xl sm:text-3xl font-medium tracking-tight text-center text-foreground mb-12">Key Elements of a Memorable Best Man Speech</h2>
           <div className="grid md:grid-cols-3 gap-8">
             {speechElements.map((element, index) => (
               <Card key={index} className="text-center bg-card border-border/60 hover:border-primary/40 transition-colors">
                 <CardHeader>
                   <element.icon className="w-12 h-12 text-primary mx-auto mb-4" />
-                  <CardTitle className="font-display text-xl font-medium">{element.title}</CardTitle>
+                  <CardTitle className="font-display text-lg font-medium">{element.title}</CardTitle>
                   <CardDescription className="text-muted-foreground">{element.description}</CardDescription>
                 </CardHeader>
               </Card>
@@ -210,7 +210,7 @@ export default function HowToWriteABestManSpeechPage(): JSX.Element {
 
           {/* Step-by-Step Guide */}
           <section className="mb-16">
-            <h2 className="font-display text-3xl font-medium text-center mb-12 text-foreground">The 4-Step Best Man Speech Process</h2>
+            <h2 className="font-display text-2xl sm:text-3xl font-medium tracking-tight text-center text-foreground mb-12">The 4-Step Best Man Speech Process</h2>
             <div className="space-y-6">
               {writingSteps.map((step, index) => (
                 <Card key={index} id={`step-${index + 1}`} className="bg-card border-border/60 hover:border-primary/40 transition-colors scroll-mt-20">
@@ -220,7 +220,7 @@ export default function HowToWriteABestManSpeechPage(): JSX.Element {
                         {step.step}
                       </div>
                       <div>
-                        <CardTitle className="font-display text-2xl font-medium mb-2">{step.title}</CardTitle>
+                        <CardTitle className="font-display text-xl font-medium tracking-tight mb-2">{step.title}</CardTitle>
                         <CardDescription className="text-lg text-muted-foreground">{step.description}</CardDescription>
                       </div>
                     </div>
@@ -242,11 +242,11 @@ export default function HowToWriteABestManSpeechPage(): JSX.Element {
 
           {/* Detailed Sections */}
           <section className="mb-16 max-w-none">
-            <h2 className="font-display text-3xl font-medium mb-8 text-foreground">Writing Your Speech: The In-Depth Guide</h2>
+            <h2 className="font-display text-2xl sm:text-3xl font-medium tracking-tight text-foreground mb-8">Writing Your Speech: The In-Depth Guide</h2>
 
             <div className="space-y-12">
               <div>
-                <h3 className="font-display text-2xl font-medium mb-4 text-foreground">1. The Perfect Opening</h3>
+                <h3 className="font-display text-xl font-medium tracking-tight text-foreground mb-4">1. The Perfect Opening</h3>
                 <p className="text-muted-foreground mb-4">
                   Start by grabbing everyone&apos;s attention and introducing yourself. You&apos;re the best man, so let them know how you fit into the groom&apos;s life.
                 </p>
@@ -258,7 +258,7 @@ export default function HowToWriteABestManSpeechPage(): JSX.Element {
               </div>
 
               <div>
-                <h3 className="font-display text-2xl font-medium mb-4 text-foreground">2. Tell a Great Story (or Two)</h3>
+                <h3 className="font-display text-xl font-medium tracking-tight text-foreground mb-4">2. Tell a Great Story (or Two)</h3>
                 <p className="text-muted-foreground mb-4">
                   This is the heart of your speech. Tell a story that highlights the groom&apos;s great qualities. It should be personal, positive, and preferably a little funny.
                 </p>
@@ -270,11 +270,11 @@ export default function HowToWriteABestManSpeechPage(): JSX.Element {
               </div>
 
               <div>
-                <h3 className="font-display text-2xl font-medium mb-4 text-foreground">3. Acknowledge the Partner</h3>
+                <h3 className="font-display text-xl font-medium tracking-tight text-foreground mb-4">3. Acknowledge the Partner</h3>
                 <p className="text-muted-foreground mb-4">
                   A great best man speech is about the couple, not just the groom. Make sure to talk about the groom&apos;s partner and your happiness for them as a couple.
                 </p>
-                <div className="bg-muted p-6 rounded-lg">
+                <div className="bg-muted p-6 sm:p-8 rounded-2xl">
                   <ul className="space-y-3 text-muted-foreground">
                     <li>Speak about the partner&apos;s wonderful qualities.</li>
                     <li>Mention how happy they make your friend.</li>
@@ -284,7 +284,7 @@ export default function HowToWriteABestManSpeechPage(): JSX.Element {
               </div>
 
               <div>
-                <h3 className="font-display text-2xl font-medium mb-4 text-foreground">4. End with a Powerful Toast</h3>
+                <h3 className="font-display text-xl font-medium tracking-tight text-foreground mb-4">4. End with a Powerful Toast</h3>
                 <p className="text-muted-foreground mb-4">
                   Your conclusion should be clear, heartfelt, and lead into the toast. Don&apos;t let the speech just fizzle out.
                 </p>
@@ -301,7 +301,7 @@ export default function HowToWriteABestManSpeechPage(): JSX.Element {
           {/* Worked example — the single most-searched thing for this term,
               and the most citable block on the page. */}
           <section className="mb-16">
-            <h2 className="font-display text-3xl font-medium mb-4 text-foreground">A Complete Best Man Speech Example</h2>
+            <h2 className="font-display text-2xl sm:text-3xl font-medium tracking-tight text-foreground mb-4">A Complete Best Man Speech Example</h2>
             <p className="text-muted-foreground mb-6">
               Here is a full speech, start to finish, at roughly 420 words — about three minutes spoken.
               Names are placeholders. Read it for shape rather than wording: the structure is what transfers,
@@ -348,8 +348,8 @@ export default function HowToWriteABestManSpeechPage(): JSX.Element {
                 </p>
               </CardContent>
             </Card>
-            <div className="mt-6 bg-muted p-6 rounded-lg">
-              <h3 className="font-display text-xl font-medium mb-3 text-foreground">Why this one works</h3>
+            <div className="mt-6 bg-muted p-6 sm:p-8 rounded-2xl">
+              <h3 className="font-display text-lg font-medium text-foreground mb-3">Why this one works</h3>
               <ul className="space-y-2 text-muted-foreground list-disc list-inside">
                 <li>It introduces the speaker in a single line and gets to a story within twenty words.</li>
                 <li>The humour is specific — a spare compass, a jumper — not generic wedding-joke material.</li>
@@ -363,7 +363,7 @@ export default function HowToWriteABestManSpeechPage(): JSX.Element {
 
           {/* Opening lines */}
           <section className="mb-16">
-            <h2 className="font-display text-3xl font-medium mb-4 text-foreground">Best Man Speech Opening Lines That Work</h2>
+            <h2 className="font-display text-2xl sm:text-3xl font-medium tracking-tight text-foreground mb-4">Best Man Speech Opening Lines That Work</h2>
             <p className="text-muted-foreground mb-6">
               The opening exists to introduce you and buy goodwill in about fifteen seconds. These four
               patterns cover almost every speech. Avoid opening with how nervous you are — it lowers the
@@ -414,7 +414,7 @@ export default function HowToWriteABestManSpeechPage(): JSX.Element {
 
           {/* Common Mistakes Section */}
           <section className="mb-16">
-            <h2 className="font-display text-3xl font-medium mb-8 text-foreground">Common Best Man Speech Mistakes to Avoid</h2>
+            <h2 className="font-display text-2xl sm:text-3xl font-medium tracking-tight text-foreground mb-8">Common Best Man Speech Mistakes to Avoid</h2>
             <Card className="bg-destructive/10 border-destructive/30">
               <CardContent className="pt-6">
                 <ul className="space-y-4">
@@ -451,8 +451,8 @@ export default function HowToWriteABestManSpeechPage(): JSX.Element {
 
           {/* Keep reading — this page is the hub, so it links out to every spoke. */}
           <section className="mb-16">
-            <div className="bg-card border border-border/60 rounded-2xl px-6 py-8">
-              <h2 className="font-display text-2xl font-medium text-foreground mb-4">Guides for your situation</h2>
+            <div className="bg-card border border-border/60 rounded-2xl p-6 sm:p-8">
+              <h2 className="font-display text-xl font-medium tracking-tight text-foreground mb-4">Guides for your situation</h2>
               <ul className="list-disc list-inside space-y-2 text-muted-foreground">
                 <li>
                   Short on time? Our free{' '}
@@ -520,20 +520,20 @@ export default function HowToWriteABestManSpeechPage(): JSX.Element {
 
           {/* CTA Section */}
           <section className="text-center">
-            <Card className="bg-primary text-primary-foreground border-primary stage-ring">
+            <Card className="bg-primary text-primary-foreground border-primary">
               <CardContent className="pt-8 pb-8">
-                <h2 className="font-display text-3xl font-medium mb-4">Ready to Write Your Perfect Best Man Speech?</h2>
-                <p className="text-xl mb-8 opacity-90">
+                <h2 className="font-display text-2xl sm:text-3xl font-medium tracking-tight mb-4">Ready to Write Your Perfect Best Man Speech?</h2>
+                <p className="text-lg sm:text-xl leading-relaxed opacity-90 mb-8">
                   Use our AI-powered speech writer to create a personalized, funny, and heartfelt best man speech in minutes.
                 </p>
                 <div className="flex flex-col sm:flex-row gap-4 justify-center">
                   <Link href="/creator#start">
-                    <Button size="lg" variant="secondary" className="bg-background text-primary hover:bg-background/90 rounded-full">
+                    <Button size="lg" variant="secondary" className="bg-background text-primary hover:bg-background/90">
                       Start Writing Your Speech
                     </Button>
                   </Link>
                   <Link href="/tips">
-                    <Button size="lg" variant="outline" className="border-primary-foreground text-primary-foreground hover:bg-primary-foreground hover:text-primary rounded-full">
+                    <Button size="lg" variant="outline" className="border-primary-foreground text-primary-foreground hover:bg-primary-foreground hover:text-primary">
                       More Best Man Speech Tips
                     </Button>
                   </Link>

@@ -37,7 +37,7 @@ const BestManSpeechTipsTwoGrooms = () => {
   ];
 
   return (
-    <div className="min-h-screen bg-background py-24 px-4 sm:px-6 lg:px-8">
+    <div className="min-h-screen bg-background px-4 sm:px-6 lg:px-8 py-20 sm:py-28">
       <JsonLd
         data={breadcrumbSchema([
           { name: 'Home', path: '/' },
@@ -46,14 +46,14 @@ const BestManSpeechTipsTwoGrooms = () => {
       />
       <JsonLd data={faqSchema(twoGroomsFaqs, '/twogrooms')} />
       <div className="max-w-4xl mx-auto">
-        <h1 className="font-display text-4xl sm:text-5xl font-medium text-foreground mb-4 text-center glow-text">Best Man Speech for Two Grooms</h1>
+        <h1 className="font-display text-4xl sm:text-5xl font-medium tracking-tight leading-tight text-foreground mb-4 text-center">Best Man Speech for Two Grooms</h1>
         <div className="text-center mb-6">
           <ArticleDates path="/twogrooms" />
         </div>
 
         {/* Front-loaded, self-contained answer — see the note on the
             how-to-write-a-speech page for why this leads. */}
-        <div className="bg-card border border-border/60 rounded-2xl px-6 py-6 mb-8">
+        <div className="bg-card border border-border/60 rounded-2xl p-6 sm:p-8 mb-8">
           <p className="text-muted-foreground leading-relaxed">
             A best man speech at a two-groom wedding follows the same shape as any other: introduce
             yourself, tell a story about the groom you know, turn toward the couple, and raise a toast.
@@ -69,18 +69,18 @@ const BestManSpeechTipsTwoGrooms = () => {
         </div>
 
         <div className="bg-card border border-border/60 rounded-2xl overflow-hidden mb-8">
-          <div className="px-6 py-8">
+          <div className="p-6 sm:p-8">
             <p className="text-lg mb-6 text-muted-foreground">Giving a best man speech at a wedding with two grooms is a special honor. These tips will help you craft a speech that celebrates both individuals and their unique love story. Best Man Speech AI can assist you in creating a personalized, heartfelt speech that honors this special occasion.</p>
 
             <Link href="/creator#start">
-              <Button className="w-full mb-8 bg-primary hover:bg-primary/90 text-primary-foreground rounded-full transition-all duration-300 transform hover:scale-105">
+              <Button className="mb-8 w-full sm:w-auto">
                 Start Your Speech with Best Man Speech AI
               </Button>
             </Link>
 
             <div className="grid md:grid-cols-2 gap-8">
               <div>
-                <h2 className="font-display text-2xl font-medium text-primary mb-4">Do:</h2>
+                <h2 className="font-display text-xl font-medium tracking-tight text-primary mb-4">Do:</h2>
                 <ul className="space-y-4">
                   {dos.map((item, index) => (
                     <li key={index} className="flex items-start">
@@ -91,7 +91,7 @@ const BestManSpeechTipsTwoGrooms = () => {
                 </ul>
               </div>
               <div>
-                <h2 className="font-display text-2xl font-medium text-destructive mb-4">Don&apos;t:</h2>
+                <h2 className="font-display text-xl font-medium tracking-tight text-destructive mb-4">Don&apos;t:</h2>
                 <ul className="space-y-4">
                   {donts.map((item, index) => (
                     <li key={index} className="flex items-start">
@@ -106,8 +106,8 @@ const BestManSpeechTipsTwoGrooms = () => {
         </div>
 
         <div className="bg-card border border-border/60 rounded-2xl overflow-hidden">
-          <div className="px-6 py-8">
-            <h2 className="font-display text-2xl font-medium text-foreground mb-4">How Best Man Speech AI Helps with Two-Groom Weddings</h2>
+          <div className="p-6 sm:p-8">
+            <h2 className="font-display text-xl font-medium tracking-tight text-foreground mb-4">How Best Man Speech AI Helps with Two-Groom Weddings</h2>
             <p className="mb-4 text-muted-foreground">Best Man Speech AI is designed to help you create a speech that&apos;s perfectly tailored for a wedding with two grooms:</p>
             <ul className="list-disc list-inside space-y-2 mb-6 text-muted-foreground">
               <li>Provides templates and suggestions specifically for two-groom weddings</li>
@@ -118,7 +118,7 @@ const BestManSpeechTipsTwoGrooms = () => {
             </ul>
             <p className="mb-6 text-muted-foreground">With Best Man Speech AI, you&apos;ll have the tools to create a speech that truly honors and celebrates both grooms on their special day.</p>
             <Link href="/creator#start">
-              <Button className="w-full bg-primary hover:bg-primary/90 text-primary-foreground rounded-full transition-all duration-300 transform hover:scale-105">
+              <Button className="w-full sm:w-auto">
                 Craft Your Speech Now
               </Button>
             </Link>
@@ -127,8 +127,8 @@ const BestManSpeechTipsTwoGrooms = () => {
 
         <FaqSection items={twoGroomsFaqs} title="Two-Groom Wedding Speech Questions" />
 
-        <div className="bg-card border border-border/60 rounded-2xl px-6 py-8">
-          <h2 className="font-display text-2xl font-medium text-foreground mb-4">Keep reading</h2>
+        <div className="bg-card border border-border/60 rounded-2xl p-6 sm:p-8">
+          <h2 className="font-display text-xl font-medium tracking-tight text-foreground mb-4">Keep reading</h2>
           <ul className="list-disc list-inside space-y-2 text-muted-foreground">
             <li>
               The fundamentals apply to any wedding — our{' '}

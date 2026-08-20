@@ -62,14 +62,14 @@ const Formy: React.FC<FormyProps> = ({ formState }) => {
   return (
     <Card
       ref={formRef}
-      className={`bg-card shadow-lg rounded-lg overflow-hidden relative
-                  ${isMobile 
-                    ? 'w-full max-w-md mx-auto' 
+      className={`relative overflow-hidden shadow-lg
+                  ${isMobile
+                    ? 'w-full max-w-md mx-auto'
                     : 'max-w-2xl mx-auto sm:w-full sm:mx-0 sm:h-[750px] sm:flex sm:flex-col'}`}
     >
-      <CardHeader className="bg-transparent py-4 px-4 sm:py-6 sm:px-6">
+      <CardHeader className="bg-transparent p-5 sm:p-8 sm:pb-6">
         <div className="flex justify-between items-center mb-2">
-          <CardTitle className="text-xl font-bold text-card-foreground sm:text-3xl">
+          <CardTitle className="font-display text-xl font-medium tracking-tight text-card-foreground sm:text-2xl">
             Best Man Speech Assistant
           </CardTitle>
           {isMobile && (
@@ -88,28 +88,28 @@ const Formy: React.FC<FormyProps> = ({ formState }) => {
           )}
         </div>
         {!isMobile && (
-          <CardDescription className="text-sm text-muted-foreground mt-2 sm:text-lg">
+          <CardDescription className="mt-2 text-sm leading-relaxed text-muted-foreground">
             Complete these questions to create a memorable and entertaining best man speech.
           </CardDescription>
         )}
-        <div className="w-full bg-accent h-1 mt-2 rounded-full overflow-hidden">
-          <div 
-            className="bg-primary h-full transition-all duration-300 ease-in-out"
+        <div className="mt-5 h-1 w-full overflow-hidden rounded-full bg-accent">
+          <div
+            className="h-full bg-primary transition-all duration-300 ease-in-out"
             style={{ width: `${isAtCheckpoint ? 100 : Math.min(100, (currentStep / (totalSteps - 1)) * 100)}%` }}
           ></div>
         </div>
       </CardHeader>
       <CardContent 
-        className={`p-4 ${isMobile 
-          ? '' 
-          : 'sm:p-6 sm:flex-grow sm:flex sm:flex-col sm:overflow-y-auto'}`}
+        className={`p-5 pt-0 ${isMobile
+          ? ''
+          : 'sm:p-8 sm:pt-0 sm:flex-grow sm:flex sm:flex-col sm:overflow-y-auto'}`}
       >
         {formStage === 'form' && submissionError && (
           <div
             role="alert"
-            className="mb-4 rounded-lg border border-destructive/40 bg-destructive/10 p-4"
+            className="mb-6 rounded-xl border border-destructive/30 bg-destructive/10 p-4"
           >
-            <p className="text-sm text-foreground">{submissionError}</p>
+            <p className="text-sm leading-relaxed text-foreground">{submissionError}</p>
             <Button
               onClick={handleRetrySubmit}
               disabled={isSubmitting}
