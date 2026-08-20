@@ -1,0 +1,974 @@
+# Best Man Speech AI — full text
+
+> A free tool that turns your own stories about the groom into a best man speech draft. Answer seven short questions, get a structured speech in under a minute. No account, no email, no payment.
+
+This file inlines the complete text of every page on the site so an agent can read the substance in one fetch instead of ten. The short index, with one line per page, is at https://www.bestmanspeechai.com/llms.txt.
+
+Attribution: Best Man Speech AI, https://www.bestmanspeechai.com. Contact: help@bestmanspeechai.com.
+
+## Key facts
+
+- Cost: free. Previously $4.99; currently no charge, no card, no trial, no paywall.
+- Signup required: no. No account, no login, no email address.
+- Output: a personalized speech draft of 500–750 words, plus a PDF download.
+- Time to use: about five minutes end to end — seven core questions, plus an optional bonus round. The speech itself is written in under a minute.
+- Data retention: the content of speeches and the personal details entered into the form are not stored.
+- Recommended best man speech length: 3–5 minutes, roughly 500–750 spoken words.
+- Spoken delivery rate: about 130 words per minute once pauses and laughs are counted. 1 minute ≈ 130 words, 2 minutes ≈ 260, 3 minutes ≈ 390.
+- Bachelor party toast length: 1–2 minutes, roughly 150–300 words.
+- When the best man speech happens: at the reception, after the meal, usually after the father of the bride and the groom have spoken.
+- Structure: introduce yourself, tell one or two stories about the groom, turn toward the couple, close on a toast.
+- The toast is the one structurally required part of the speech.
+
+## Definitions
+
+Best man speech: a short toast, traditionally given at the wedding reception, in which the groom's closest friend or brother introduces himself, tells one or two stories about the groom, acknowledges the couple, and raises a glass to their marriage. A good one runs three to five minutes — roughly 500 to 750 spoken words — and always closes on a toast.
+
+Bachelor party speech: a short toast given to the groom and his friends before the wedding, usually over dinner early in the evening. It runs one to two minutes — far shorter than the wedding speech — and follows one angle, one funny story, a beat of sincerity, then the toast.
+
+## Contents
+
+- Best Man Speech Generator — https://www.bestmanspeechai.com/best-man-speech-generator
+- How to Write a Best Man Speech — https://www.bestmanspeechai.com/how-to-write-a-speech
+- Best Man Speech Tips: Do's and Don'ts — https://www.bestmanspeechai.com/tips
+- Best Man Speech for Your Brother — https://www.bestmanspeechai.com/best-man-speech-for-brother
+- Best Man Speech for Your Best Friend — https://www.bestmanspeechai.com/best-man-speech-for-best-friend
+- Best Man Speech for Your Cousin — https://www.bestmanspeechai.com/best-man-speech-for-cousin
+- How to Write a Funny Best Man Speech — https://www.bestmanspeechai.com/funny-best-man-speech
+- How to Write a Short Best Man Speech — https://www.bestmanspeechai.com/short-best-man-speech
+- Bachelor Party Speech: Tips & Examples — https://www.bestmanspeechai.com/bachelor-party-speech
+- Best Man Speech for Two Grooms — https://www.bestmanspeechai.com/twogrooms
+
+---
+
+# Best Man Speech Generator
+
+URL: https://www.bestmanspeechai.com/best-man-speech-generator
+
+## Best Man Speech Generator
+Answer seven questions about the groom. Get a personalized best man speech in under a minute. Free, no signup.
+This best man speech generator turns your own stories about the groom into a finished speech draft. You answer seven short questions — his name, his partner's name, how long you have known him, how you met, what he is like, and one moment with him you still bring up — and it returns a structured speech with an opening, your stories, a turn toward the couple, and a closing toast. Output runs 500 to 750 words, which is three to five minutes spoken, the standard best man speech length. It is free, requires no account or email, takes about five minutes end to end, and includes a PDF download. The speech is written from your specifics rather than a template, so treat it as a strong first draft and change any phrasing that does not sound like how you actually talk.
+No signup or email
+About 5 minutes
+PDF download
+### How the Best Man Speech Generator Works
+1
+#### Answer 7 Questions About the Groom
+Who he is, how you met, how long you have known him, what he is actually like, and one moment with him you still bring up. Plain questions — no writing required, and you can skip any of them.
+2
+#### The Generator Writes Your Draft
+Your answers are built into a full speech with an opening, your stories in the right order, a turn toward the couple, and a closing toast. It takes under a minute.
+3
+#### Download It and Make It Yours
+Read it out loud, change anything that does not sound like how you talk, and take the PDF with you. The draft is a starting point, not a script you are stuck with.
+### What the Generator Asks You
+Seven core questions, plus an optional bonus round if you want to add more. Every one of them is skippable, and none of them ask you to write anything long.
+What's the name of the groom?
+What's the name of the groom's partner?
+What is your name?
+How long have you known him?
+How did you and the groom meet?
+What are the groom's best qualities?
+Tell us about a moment with him you still bring up
+The last one is the question people get stuck on, and it is also the one that does the most work. If nothing comes to mind, the form offers prompts — a trip, a bad decision, a time he showed up for you.
+### What You Get
+#### Built from your stories, not templates
+The generator writes around the specifics you give it — his name, his habits, the moment you described. It is not filling blanks in a stock speech, which is why the output does not read like one.
+#### Free, with no account
+No signup, no email, no card. It was $4.99 and it is currently free. Answer the questions and the speech is generated straight away.
+#### The right length, automatically
+Output lands in the 500–750 word range — three to five minutes spoken. The most common mistake best men make is running long, and this removes the decision.
+#### A PDF you can hold
+Download the finished speech as a PDF. Printed notes look far better at the top table than a phone, and they will not die halfway through.
+### Why Not Just Use ChatGPT?
+You can, and if you already know exactly what you want to say it will do a reasonable job. The difference is the questions.
+Asked to write a best man speech from a blank prompt, a general chatbot has nothing to work with, so it produces the average of every best man speech ever written — "when I first met John, I knew we would be friends for life". The problem was never the writing. It was that nobody told it anything specific.
+This generator is a structured interview first and a writer second. It asks the questions a speechwriter would ask, in the order that gets useful answers, and it pushes on the one that matters — the moment you still bring up. Then it writes around what you gave it. Same underlying model, far better input.
+It also enforces the things people get wrong unprompted: length, running order, ending on a toast rather than a joke, and giving the groom's partner real presence instead of one polite sentence.
+### An Example of What It Generates
+An extract from a generated draft — the opening and the toast. The stories are whatever you put in; the structure around them is what the generator supplies.
+"Good evening, everyone. For those who don't know me, I'm Tom — I've had the job of being James's best friend since a geography field trip in 2009, which is longer than most of the marriages he's made jokes about tonight."
+"James is the most stubbornly reliable person I know. When my car died outside Bristol at one in the morning, he drove ninety minutes to get me, said nothing about it the entire way back, and then brought it up at every single opportunity for the next four years."
+[ … your stories, the turn toward the couple … ]
+"What I'll say about Anna is this. I've watched James become steadier and considerably less certain that he's right about everything, and both of those things started around the time he met her. She is very good for him, and he knows it."
+"So please, everyone, raise your glasses. To James and Anna."
+### Best Man Speech Generator FAQs
+#### Is the best man speech generator free?
+Yes. It was previously $4.99 and is currently free. You get a full personalized speech, a PDF download, and our highest-quality model at no cost — no card, no trial, no paywall at the end.
+#### Do I need an account to generate a speech?
+No. There is no signup, no login, and no email required. Answer the seven questions and the speech is generated straight away in the browser.
+#### How long does the generator take?
+About five minutes end to end. Seven core questions, plus an optional bonus round if you want to add more detail. The speech itself is written in under a minute once you submit.
+#### How long is the speech it generates?
+Between 500 and 750 words, which is three to five minutes spoken at a comfortable pace — the standard length for a best man speech. Running long is the most common mistake best men make, so the generator holds the length for you.
+#### Will the generated speech sound generic?
+It is written from your answers rather than a template, so the stories, names, and details are yours. That said, read it out loud before the day and swap any phrasing that does not sound like how you actually talk — the gap between "a good speech" and "your speech" is usually a handful of words.
+#### Can I edit the speech after it is generated?
+Yes, and you should. Download the PDF, read it aloud, and change anything that feels off. Treat the output as a strong first draft rather than a finished script.
+#### Do you store my answers or my speech?
+No. We do not store the content of speeches or the personal details entered into the form. See our privacy policy for the full detail on what is and is not retained.
+#### Is this better than asking ChatGPT to write a best man speech?
+It uses the same class of model, but it asks you the questions a speechwriter would ask before writing anything. A blank chatbot prompt has no specifics to work with, so it returns the average of every best man speech ever written. The structured interview is the difference, along with enforced length, running order, and a proper toast at the end.
+### Want to write it yourself instead?
+Our complete guide to writing a best man speech covers the full process — structure, openings, stories, and delivery.
+The best man speech tips page is the do's, don'ts, and timings in one place.
+Speaking for your brother? See how to write a best man speech for your brother.
+Also toasting at the stag do? Read the bachelor party speech guide.
+Two grooms? See our guide to speeches at two-groom weddings.
+### Your Speech Is Seven Questions Away
+Free, no signup, PDF included. Most people finish in about five minutes.
+Start the Generator
+
+---
+
+# How to Write a Best Man Speech
+
+URL: https://www.bestmanspeechai.com/how-to-write-a-speech
+Published: 2025-07-25. Updated: 2026-07-27.
+
+## How to Write a Great Best Man Speech
+Being asked to be the best man is a huge honor. Our guide will walk you through writing a speech that's funny, heartfelt, and unforgettable—for all the right reasons.
+A best man speech is a short toast, traditionally given at the wedding reception, in which the groom's closest friend or brother introduces himself, tells one or two stories about the groom, acknowledges the couple, and raises a glass to their marriage. A good one runs three to five minutes — roughly 500 to 750 spoken words — and follows four steps: brainstorm your material and pick a theme, structure it into a clear arc, draft and cut it back, then rehearse until it sounds like speech rather than writing. The humour exists to earn the sincerity at the end, so two or three jokes that genuinely land beat eight that half-work. Start three to four weeks before the wedding, leave the draft alone for a few days, then edit it once with fresh eyes. Always close on a toast, and keep the final line short.
+Published July 25, 2025 · Updated July 27, 2026
+10 min read
+For any best man
+Step-by-Step Guide
+Try Our Best Man Speech Writer
+### Key Elements of a Memorable Best Man Speech
+#### The Perfect Balance
+Master the mix of humor and sincere emotion
+#### Personal Stories
+Share anecdotes that highlight the groom's character
+#### A Memorable Toast
+End with a powerful and meaningful toast to the couple
+#### Quick Best Man Speech Tips
+Start by introducing yourself and how you know the groom.
+Share a short, funny, and appropriate story about the groom.
+Keep it under 5 minutes – short and sweet is best.
+End with a heartfelt toast to the happy couple.
+### The 4-Step Best Man Speech Process
+1
+#### Brainstorm & Outline
+Gather your stories and ideas, and decide on a theme for your speech.
+Recall key memories
+Note the groom's best qualities
+Choose a tone (funny, heartfelt, or both)
+2
+#### Structure Your Speech
+Organize your points into a clear and engaging flow.
+Craft a strong opening
+Develop 2-3 core stories
+Plan a meaningful conclusion & toast
+3
+#### Write and Refine
+Draft your speech, then edit for clarity, flow, and impact.
+Write like you talk
+Avoid inside jokes
+Read it aloud to catch awkward phrasing
+4
+#### Practice and Deliver
+Rehearse your speech until you feel confident and can deliver it naturally.
+Time your speech (aim for 3-5 mins)
+Practice making eye contact
+Bring notes, but don't just read from them
+### Writing Your Speech: The In-Depth Guide
+#### 1. The Perfect Opening
+Start by grabbing everyone's attention and introducing yourself. You're the best man, so let them know how you fit into the groom's life.
+State your name: "Good evening everyone, for those who don't know me, my name is [Your Name]."
+Explain your relationship: "...and I've had the honor of being [Groom's Name]'s best friend for the past 10 years."
+Thank the guests: "It's wonderful to see so many people here to celebrate [Groom] and [Partner]."
+#### 2. Tell a Great Story (or Two)
+This is the heart of your speech. Tell a story that highlights the groom's great qualities. It should be personal, positive, and preferably a little funny.
+Focus on a positive trait: Is he loyal, funny, generous? Tell a story that shows it.
+Keep it appropriate: This is a wedding, not a roast. Avoid stories about exes, illegal activities, or anything truly embarrassing.
+Connect it to the couple: Transition from your story about the groom to how you've seen him grow with his new partner. For example, "I always knew he was [trait], but seeing him with [Partner's Name] has brought out a whole new level of..."
+#### 3. Acknowledge the Partner
+A great best man speech is about the couple, not just the groom. Make sure to talk about the groom's partner and your happiness for them as a couple.
+Speak about the partner's wonderful qualities.
+Mention how happy they make your friend.
+Welcome them to the family on behalf of the friends.
+#### 4. End with a Powerful Toast
+Your conclusion should be clear, heartfelt, and lead into the toast. Don't let the speech just fizzle out.
+Share a heartfelt wish for their future.
+Offer a piece of advice (if it feels right).
+Clearly ask guests to join you: "Now, if you'll all please raise your glasses..."
+Deliver the toast: "To the happy couple, [Groom] and [Partner]! Wishing you a lifetime of love and happiness."
+### A Complete Best Man Speech Example
+Here is a full speech, start to finish, at roughly 420 words — about three minutes spoken. Names are placeholders. Read it for shape rather than wording: the structure is what transfers, the stories have to be yours.
+"Evening everyone. For those who don't know me, I'm Tom — Jack's best man, and the person responsible for making sure he actually turned up today. You're welcome."
+"Jack and I met when we were eleven, on the first day of secondary school. He was the kid who'd brought a full pencil case with a spare compass, in case anyone needed a spare compass. Nobody ever needed a spare compass. But that's Jack — twenty years later, he's still the person who turns up prepared for a problem you didn't know you had."
+"When my car broke down at two in the morning about four hours from home, I called Jack. He didn't ask why I was there. He didn't ask why I hadn't called anyone closer. He just said 'give me three hours' and hung up. He arrived with jump leads, a flask of tea, and a spare jumper, because — and I quote — 'you never bring a jumper.' He was right. I never bring a jumper."
+"That's the thing about Jack. He shows up. Quietly, without making it a thing, every single time."
+"And then he met Sarah. I noticed it before he said anything — he started laughing more. Not politely. Properly, the ugly laugh he's spent his whole life trying to suppress. Sarah, you got the real one within about a month, which took the rest of us the better part of a decade."
+"Sarah, you are unbelievably kind, you are much funnier than he is, and you have made my oldest friend into a more relaxed and considerably happier man. I'm not going to pretend I know what makes a marriage work. But I know what I've watched for the last three years, and it looks a lot like two people who are genuinely better together than apart."
+"So — if everyone could please raise a glass. To Jack and Sarah."
+#### Why this one works
+It introduces the speaker in a single line and gets to a story within twenty words.
+The humour is specific — a spare compass, a jumper — not generic wedding-joke material.
+One story carries the whole speech, rather than four half-told ones.
+The funny opening earns the sincere turn; the sincerity does not arrive cold.
+The partner gets real, specific praise rather than one polite sentence.
+The final line is six words long.
+### Best Man Speech Opening Lines That Work
+The opening exists to introduce you and buy goodwill in about fifteen seconds. These four patterns cover almost every speech. Avoid opening with how nervous you are — it lowers the room's confidence in you before you've said anything.
+#### The straight introduction
+"For those who don't know me, I'm Tom, and I've been Jack's best friend since we were eleven." Safe, clear, works in any room. Follow it immediately with a story.
+#### The self-deprecating open
+"Jack asked me to keep this short, tasteful, and free of any story involving Barcelona. So this'll be about ninety seconds." Gets a laugh without a joke at anyone else's expense.
+#### The cold open
+Start mid-story — "It's two in the morning and my car has died on a motorway four hours from home" — then introduce yourself once the room is listening. High risk, high reward.
+#### The honest open
+"I've known Jack for twenty years and I still had no idea how to start this." Works well if the speech is going to lean sincere rather than funny.
+### Common Best Man Speech Mistakes to Avoid
+Too many inside jokes: A few are okay, but the whole room should be able to enjoy the speech.
+Forgetting the partner: The speech is for the couple, not just your buddy.
+Making it too long: Keep it under 5 minutes. No one has ever complained about a short speech.
+Telling inappropriate stories: Avoid anything about ex-partners, past mistakes, or embarrassing moments.
+### Best Man Speech FAQs
+#### How far in advance should I write my best man speech?
+Start three to four weeks out. Draft it early, then leave it alone for a few days before editing — the weak lines are much easier to spot when the writing is not fresh. Rehearsing needs about a week of casual practice, not a panicked night before.
+#### How many jokes should a best man speech have?
+Fewer than you think. Two or three that genuinely land beat eight that half-work. A best man speech is not a stand-up set — the humour exists to earn the sincerity at the end, not to replace it.
+#### What if I am not funny?
+Then do not perform funny. Specific, warm, well-told stories work on any audience, and a heartfelt speech delivered well is remembered more fondly than a joke-dense one delivered nervously. Play to sincerity and the laughs you do get will be real ones.
+#### What should the best man speech end with?
+A toast, always. Turn from the groom to the couple, say something you actually believe about them, then raise your glass and name them clearly so the room knows to join. Keep the final line short — that is the sentence people carry out of the room.
+#### Can I use an AI-generated best man speech as-is?
+You can, but it works better as a first draft. Our generator builds the speech from your own answers, so the stories are yours — but read it out loud and swap any phrasing that does not sound like how you actually talk. The gap between "good speech" and "his speech" is usually a handful of words.
+### Guides for your situation
+Short on time? Our free best man speech generator turns seven answers into a full draft in under a minute.
+Speaking for your brother? See how to write a best man speech for your brother — the material and the boundaries are both different.
+Speaking for your best friend or your cousin? Each relationship changes what you can say and what you have to find out.
+Going for laughs? See how to write a funny best man speech — where the laughs come from and how far a roast can go.
+Been asked to keep it brief? Our guide to the short best man speech has word counts by length and a cut list.
+Also giving the bachelor party toast? The bachelor party speech guide covers the shorter, looser version.
+Two grooms? Read our guide to speeches at two-groom weddings.
+Want the checklist rather than the full process? Try our best man speech tips.
+### Ready to Write Your Perfect Best Man Speech?
+Use our AI-powered speech writer to create a personalized, funny, and heartfelt best man speech in minutes.
+Start Writing Your Speech More Best Man Speech Tips
+
+---
+
+# Best Man Speech Tips: Do's and Don'ts
+
+URL: https://www.bestmanspeechai.com/tips
+Published: 2025-06-23. Updated: 2026-07-27.
+
+## Best Man Speech Tips
+Published June 23, 2025 · Updated July 27, 2026
+Crafting the perfect best man speech can be challenging, but with these tips and the help of Best Man Speech AI, you'll deliver a memorable and heartfelt speech that will have everyone smiling (and maybe shedding a tear or two).
+Get Started with Best Man Speech AI
+### Do:
+Introduce yourself and how you know the groom.
+Mention the groom's good qualities (kindness, adventurous spirit, etc.).
+Discuss how the new spouse has positively affected the groom.
+Include short anecdotes that exemplify the groom's qualities.
+If you know the new spouse well, include positive points about them too.
+Acknowledge the effort put into the wedding and how beautiful it turned out.
+For a toast, include a call to action at the end.
+### Don't:
+Comment on anyone's appearance unless you know them extremely well.
+Tell embarrassing or humiliating anecdotes about anyone, even the groom.
+Share 'need-to-know' anecdotes about anyone (e.g., pregnancy scares, drug use).
+Be mean, even if you think it's funny.
+Include 'ball and chain', 'whipped', 'trapped', or 'simp' jokes.
+Ramble - keep it under 5 minutes, preferably closer to 3.
+### How Best Man Speech AI Can Help
+Struggling to put these tips into practice? Best Man Speech AI is here to assist you every step of the way:
+Generate personalized speech outlines based on your relationship with the groom
+Offer suggestions for appropriate anecdotes and jokes
+Help you strike the right balance between heartfelt and humorous
+Ensure your speech hits all the key points without rambling
+Provide instant feedback and improvements as you refine your speech
+With Best Man Speech AI, you'll have the confidence to deliver a speech that's memorable for all the right reasons.
+Create Your Perfect Speech Now
+### How long should each wedding speech be?
+Speech Length Spoken words When
+Best man 3–5 min
+500–750
+Reception, after the meal
+Bachelor party toast 1–2 min
+150–300
+Early evening, over dinner
+Father of the bride 3–5 min
+500–750
+Usually first of the speeches
+Groom 3–5 min
+500–750
+Before the best man
+Time yourself out loud rather than estimating from the page — most people read roughly 40% faster silently than they speak.
+### Best Man Speech Questions
+#### How long should a best man speech be?
+Three to five minutes, which is roughly 500 to 750 words spoken at a comfortable pace. Under three minutes feels thin; past five, you can feel the room drift. Time yourself out loud rather than guessing from the page — most people read faster silently than they speak.
+#### How do I start a best man speech?
+Introduce yourself in one line, then get to a story fast. "For those who don't know me, I'm Tom, and I've been Jack's best friend since we were eleven" does the job. Skip the throat-clearing about how nervous you are — it lowers the room's confidence in you before you have said anything.
+#### What should I avoid in a best man speech?
+Anything the grandparents should not hear, ex-partners, inside jokes only three people understand, and roasting that never turns into warmth. Also avoid reading from your phone — printed notes look far better and will not die mid-speech.
+#### When does the best man speech happen?
+Usually during the reception, after the meal, and typically after the father of the bride and the groom have spoken. Confirm the running order with whoever is coordinating the day so you are not caught off guard.
+#### Should I memorize my speech or read it?
+Neither extreme. Memorizing word for word means one blank moment derails you; reading every line means no eye contact. Know your opening and closing cold, keep bullet notes for the middle, and let the delivery breathe.
+### Keep reading
+Want the full process rather than a checklist? Read our complete guide to writing a best man speech, covering structure, openings, and delivery.
+Speaking at the bachelor party too? The bachelor party speech guide covers the shorter, looser toast.
+Rather not start from a blank page? Our free best man speech generator writes a first draft from seven answers.
+Is the groom your brother? Our guide to the best man speech for a brother covers what only a sibling can say.
+Your best friend or your cousin? Each has its own guide and worked example.
+Want it funnier or shorter? Both have a dedicated guide.
+Two grooms? See our tips for speeches at two-groom weddings.
+
+---
+
+# Best Man Speech for Your Brother
+
+URL: https://www.bestmanspeechai.com/best-man-speech-for-brother
+Published: 2026-07-31. Updated: 2026-07-31.
+
+## Best Man Speech for Your Brother
+You have more material than anyone else in the room and less distance from it. This guide is about using the first and managing the second.
+A best man speech for a brother runs three to five minutes — the same length as any best man speech, roughly 500 to 750 words. What changes is the material, not the format. Every friend in the room met your brother as a finished adult; you watched him become one, so lead with a memory from before anyone else knew him. Then say what changed in him when he met his partner, and toast them both. Being family gives you more licence to mock him gently and less room for revelations — the test is whether a story lands as fond or as news to your parents. Give your parents one line near the end, not a tribute. And put your most emotional sentence in the middle rather than the final line, so if your voice goes you still have a steady toast to finish on.
+Published July 31, 2026
+6 min read
+Older or younger brother
+Funny & heartfelt
+Write Your Brother's Speech
+### Why a Brother's Speech Is Different
+A best friend gives a speech about a friendship. You are giving a speech about a life you were present for from the start, in front of the two people who were there for all of it. That changes three things.
+You have too much material, not too little. Most best men struggle to fill four minutes. You could fill forty, and every story feels essential to you because you were in it. Almost none of them are essential to the room. Choosing well matters more here than writing well.
+Half the room already knows your stories. Your parents, your other siblings, the aunts and uncles — they have heard the family anthology. A story they know still works if you tell it from your angle rather than the family's, but a story that surprises everyone equally is worth more.
+The affection is assumed, so you can be blunter. When a friend says something sincere about the groom, it is a statement. When a brother does, after twenty years of saying nothing of the kind, it is an event. This is the single biggest advantage you have — and most brothers waste it by hiding behind jokes the whole way through.
+### What Works and What Doesn't
+#### The Do's
+Use a memory from before anyone else in the room knew him.
+Say plainly what you think of him — brothers rarely do, and it lands.
+Give your parents one line near the end. Ten seconds, no more.
+Spend real time on his partner and what changed in him.
+Rehearse the emotional sentence until your voice stops catching.
+#### The Don'ts
+Don't run long just because you have thirty years of material.
+Don't tell a story your mother is hearing for the first time.
+Don't make it a family history — the couple is the subject.
+Don't settle old scores, even affectionately. The room can tell.
+Don't put your most emotional line last, where a wobble ends the speech.
+### Your 4-Step Plan
+1
+#### Find the Memory Only You Have
+Everyone else met him as a finished adult. You did not. Reach for something from before the version of him standing there today — a habit at nine, a plan at fifteen, something he was certain about and wrong about. That is the material no friend can bring.
+2
+#### Decide What Your Parents Can Hear
+You have more licence than any friend and a harder audience. Family affection is assumed, so gentle mockery reads as warmth — but a story your mother has never heard reads as a reveal. Run each story through one filter: does this land as fond, or as news?
+3
+#### Build the Before-and-After
+A brother speech has a shape friends cannot borrow: who he was, then who he became when he met his partner. Open with the old story, name the change honestly, then turn to the couple. That progression is the whole speech.
+4
+#### Land the Toast Without Losing It
+Put the sentence that gets you near the middle, not the end. Close on something simple and steady, raise your glass, and name them both clearly so the room knows to join you.
+### Older Brother or Younger Brother?
+The same four steps apply, but the natural angle is different — and playing to the one you actually have is easier than manufacturing the other.
+#### If you're the older brother
+Your angle is having watched him arrive. You remember him before he was interesting, and you are the only person who can describe the distance between then and now.
+The trap is sounding like a second father. Keep the pride in, take the appraisal out — "I'm proud of the man he's become" is a school report. Say what you actually noticed change and let the room draw the conclusion.
+#### If you're the younger brother
+Your angle is having copied him. Looking up to someone is genuinely moving material, and admitting it out loud is something brothers almost never do in public.
+The trap is apologising for your position — no "I know I'm only the little brother" openings. Fifteen years of copying everything he did is a stronger first line than any joke you could write.
+### A Best Man Speech for a Brother: Full Example
+Around 340 words — a little over two and a half minutes out loud. Short by best man standards, and deliberately so: one story, one turn, one toast.
+"For anyone who doesn't know me — I'm Dan, I'm Michael's younger brother, and I've been following him around since 1994."
+"When Michael was eleven he decided he was going to be a marine biologist. Not wanted to be — was going to be. He read every book in the library about it, he made me test him on types of shark, and he told our mum, in writing, that the family holiday should be rescheduled around the tides."
+"He is an accountant. In Reading. But here's the thing — he still knows every type of shark. Ask him later. He has never once let go of something he decided to care about, and I have watched him do that with a career, with a football team that has given him nothing back in thirty years, and with the people he loves."
+"Which brings me to Priya. I met her about a month after they started seeing each other, and I remember going home and telling our parents that Michael had gone quiet in a way I'd never seen. Not nervous. Settled. He'd stopped performing. That was four years ago and he hasn't started again since, and I think that is the most useful thing I can tell you about what she has done for him."
+"Mum, Dad — you should be very pleased with today. I know I am."
+"Michael, you have been an extremely difficult act to follow for thirty-one years, and I would not have wanted anyone else out in front. Priya, welcome to it. Everyone, please raise your glasses — to Michael and Priya."
+#### What makes it land
+The opening states the relationship in one line and moves straight into a story.
+The shark story is sibling-only material — no friend was there for it.
+The joke is about a harmless obsession, so it reads as fond rather than as a reveal.
+The same trait that carries the joke carries the sincere turn, so nothing is wasted.
+The observation about the partner is specific and evidenced, not a compliment.
+The parents get one line, near the end, and it does not become a second speech.
+The emotional beat sits before the toast, so the last line stays steady.
+### Let the Tool Do the Cutting
+→
+The hard part of a brother's speech is not writing — it is choosing.
+Answer seven questions about him, put in the stories you keep circling back to, and our generator returns a structured draft at the right length. You get to see which memories actually earn their place once they are on the page — then rewrite the lines that don't sound like you.
+Write Your Brother's Speech Read the Full Guide
+### Brother Best Man Speech FAQs
+#### What should a brother say in a best man speech?
+Say the thing only a brother is allowed to say. Everyone else in the room met him as a finished adult — you watched him become one. One specific memory from before he was the man standing there, what changed in him when he met his partner, and a toast. That progression is the whole speech, and no friend can give it.
+#### Should a brother be the best man?
+It is common and entirely traditional, though there is no rule. Some grooms pick a brother, some pick a friend and give the brother a reading or a separate toast. If you have been asked, the sibling relationship is an advantage — you have more material and more licence than anyone else speaking that day.
+#### How long should a brother's best man speech be?
+Three to five minutes, same as any best man speech — roughly 500 to 750 words. Being family is not a licence to run long. If anything the risk is higher, because you have decades of material and every story feels essential to you and to nobody else.
+#### What if I am the younger brother?
+Lean into it rather than apologising for it. Looking up to someone is a genuinely moving angle, and "I spent fifteen years copying everything he did" is a stronger opening than any joke. Younger-brother speeches often land harder precisely because the admiration is real and the room can hear it.
+#### Should I mention our parents in the speech?
+Briefly, and near the end. One line acknowledging them — thanking them, or noting what they would be seeing right now — costs ten seconds and means an enormous amount. Keep it short. This is your brother's wedding, not a family retrospective, and a long tribute to your parents pulls focus from the couple.
+#### How do I get through it without crying?
+Assume you will wobble and plan for it. Put the most emotional sentence in the middle rather than the final line, so a crack in your voice does not derail the toast. Rehearse that specific line out loud until it stops catching. And if you do go, pause, breathe, and carry on — the room is on your side, and nobody has ever thought less of a brother for it.
+### Keep reading
+Want a draft to react to? Our free best man speech generator builds one from your own answers.
+For the full process — structure, openings, delivery — read our complete guide to writing a best man speech.
+Not a sibling? We also have guides for a best friend and a cousin.
+Want more laughs, or less time? See how to write a funny best man speech and the short best man speech guide.
+Speaking at his bachelor party too? The bachelor party speech guide covers the shorter, looser toast.
+Short on time? Our best man speech tips are the do's, don'ts, and timings in one page.
+Your brother marrying another man? See our guide to speeches at two-groom weddings.
+### One Speech, One Brother, One Shot
+Answer a few questions about him and get a personalized best man speech draft in minutes. Free, no signup.
+Get Started for Free
+
+---
+
+# Best Man Speech for Your Best Friend
+
+URL: https://www.bestmanspeechai.com/best-man-speech-for-best-friend
+Published: 2026-08-10. Updated: 2026-08-10.
+
+## Best Man Speech for Your Best Friend
+Twenty years of material and four minutes to use it. Almost every problem with a best friend's speech is a choosing problem, not a writing one.
+A best man speech for a best friend runs three to five minutes — roughly 500 to 750 words. The hard part is selection, not writing: you have more stories than anyone else speaking and no natural structure to hang them on. Pick a single era of the friendship rather than summarising all of it, and choose a story that reveals a trait he still has today, so the same material can carry both the laugh and the sincere turn. Translate any reference the whole room cannot follow, or cut it — an inside joke that lands for six people and confuses ninety is the most common way these speeches fail. Then say the thing best friends never say out loud: one specific sentence about what he has meant to you, placed just before you turn to the couple and toast them.
+Published August 10, 2026
+6 min read
+Childhood, uni or work
+Funny & heartfelt
+Write Your Best Friend's Speech
+### Why This Is the Hardest Speech to Write
+A brother has a built-in structure — before and after, watched him grow up. A colleague has a narrow, manageable slice. You have neither. You have an enormous unsorted archive and an audience expecting the best speech of the day, because you are the one who is supposed to know him best.
+Your problem is selection, not material. Most best men worry about having enough to say. You will write four minutes without trying and then discover it is a list. The speeches that fail here are almost never short — they are five stories deep and nothing lands, because none of them got the sixty seconds they needed.
+Half your best material is unusable. The stories that define the friendship are frequently the ones his grandmother cannot hear. This feels like a devastating constraint and is actually a useful filter: it pushes you off the obvious anecdotes and onto the ones that say something.
+You are fluent in a language most of the room does not speak. Years of shorthand, nicknames and references that need no explanation between you two need a great deal of explanation to everyone else. Every untranslated reference costs you the room a little, and they add up faster than you expect.
+### What Works and What Doesn't
+#### The Do's
+Pick one era of the friendship and stay in it.
+Translate any reference the whole room cannot follow.
+Say out loud what the friendship has actually meant to you.
+Name the moment you noticed his partner had changed him.
+Choose a story that shows a trait, not just an incident.
+#### The Don'ts
+Don't deliver a highlights reel of five half-told stories.
+Don't tell a story that needs four sentences of setup.
+Don't mention an ex, ever, however funny it was at the time.
+Don't hide behind jokes for the entire speech.
+Don't fake a closeness the room can tell you no longer have.
+### Your 4-Step Plan
+1
+#### Pick the Era, Not the Anthology
+You have too much history, and the instinct is to cover all of it. Resist it. Choose the single period when he became recognisably the man standing there — the shared house, the first job, the year everything went wrong — and live inside it. One era told in detail beats a decade summarised.
+2
+#### Find the Trait Underneath the Story
+An anecdote is what happened once. A trait is what he does every time, and a trait can carry both a laugh and a sincere turn later in the speech. Before you write anything, finish this sentence: he has never once been able to... Whatever follows is the spine of your speech.
+3
+#### Translate the Inside Jokes
+The fastest way to lose a wedding room is a reference that lands for six people. If something genuinely matters, spend one line letting everyone in on it — the setup is usually funnier than the punchline anyway. If it cannot survive that translation, it belongs in the bachelor party toast instead.
+4
+#### Say the Thing You Have Never Said
+Best friends joke constantly and rarely state the obvious. That gap is your best material and almost nobody uses it. One specific, concrete sentence about what he has meant to you, placed just before the toast, will be the line his family repeats to you at the bar afterwards.
+### Where the Friendship Started Changes the Angle
+The four steps are the same either way. What differs is the material you are naturally sitting on — and which trap you are most likely to walk into.
+#### The childhood friend
+Your advantage is the same one a brother has: you knew him before he was finished. Nobody else can describe the eleven-year-old version, and the distance between that boy and the man at the top table is a story that writes itself.
+The trap is nostalgia without a point. A childhood story has to earn its place by showing something still true about him today — otherwise it is just a slideshow, and the room politely waits it out.
+#### The university friend
+You met him at the exact moment he was choosing who to be, which makes this the richest period for material. You also have the most unusable stories of anyone in the room, and you know it.
+The trap is assuming the good ones are the wild ones. The best university story is usually the quiet one — the night he talked you through something, the thing he was serious about when nobody was watching.
+#### The friend from work or later
+You know the adult, which sounds like a weakness and is not. You have seen him under pressure, and you can say how he behaves when things are difficult — something no childhood friend can speak to at all.
+The trap is the office anecdote. Nobody at a wedding can follow a story that requires knowing your industry. Keep the setting, lose the jargon, and lead with what it revealed about him.
+### A Best Man Speech for a Best Friend: Full Example
+Around 350 words — just under three minutes out loud. One era, one trait, one turn, one toast. Notice how little of the friendship it actually covers.
+"Evening, everyone. I'm Sam. I met Josh in the first week of university, because he knocked on my door to ask if I had a saucepan, and then kept the saucepan."
+"I want to tell you about our second year, when the four of us lived in a house on Norfolk Street with a boiler that worked for about eleven days total. Josh didn't call a plumber. Josh bought a book about boilers. He read the book, he took the front off the boiler, and he stood there for a whole afternoon with a torch in his mouth, absolutely refusing to accept that this was beyond him."
+"It was beyond him. We were cold until April. But that is Josh — he has never once in twelve years been able to walk past a problem and let somebody else solve it. I have been on the receiving end of that more times than he knows. When my dad was ill in 2021, Josh drove three and a half hours on a Tuesday, said almost nothing, sat in the kitchen with me, and drove back. He never brought it up again."
+"So when he told me about Alice, I was mostly interested in whether she could handle that — because it is not always easy being loved by someone who insists on fixing things. And what I noticed, the first weekend I spent with the pair of them, is that she doesn't stop him. She just quietly makes sure he eats something first."
+"Josh, you have been the most reliable thing in my adult life, and I have never once said that to your face, so you are getting it in front of a hundred and twenty people and a microphone."
+"Alice, thank you for taking him on. Everyone, please be upstanding — to Josh and Alice."
+#### What makes it land
+The opening states the relationship and gets a laugh in one sentence, with no throat-clearing.
+It commits to one era — the shared house — instead of surveying twelve years.
+The boiler story is funny because of the detail, not because of a punchline.
+The same trait that carries the joke carries the serious paragraph, so nothing is wasted.
+The sincere beat is a specific incident with a date, not an adjective.
+The observation about the partner is something he noticed, not a compliment he invented.
+The most emotional line is named as unusual — which is exactly why it lands.
+### Let the Tool Do the Choosing
+→
+You do not have a blank page problem. You have a too many pages problem.
+Answer seven questions about him, throw in the stories you keep coming back to, and our generator returns a structured draft at the right length. Seeing which memories survive the cut is usually the moment the speech becomes obvious — then rewrite the lines that don't sound like you.
+Write Your Best Friend's Speech Read the Full Guide
+### Best Friend Best Man Speech FAQs
+#### What do you say in a best man speech for your best friend?
+Pick one era of the friendship rather than summarising all of it. A best friend speech fails when it becomes a highlights reel — five thin stories that each need two minutes of setup. Choose the period when he became recognisably himself, tell one story from it properly, say what you noticed change when he met his partner, and toast them. One story told well beats a decade told quickly.
+#### How do I choose which story to tell about my best friend?
+Use two filters. First, can a stranger follow it in three sentences of setup? If it needs more, it is an inside joke wearing a story's clothes. Second, does it show a trait rather than an incident? "The time he got us lost" is an anecdote; "he has never once admitted he was lost" is a trait, and a trait can carry both the joke and the sincere turn later.
+#### Can I use inside jokes in a best man speech?
+One, maybe, and only if you translate it. An inside joke that lands for six people and confuses ninety is the single most common way a best friend speech dies — the six laugh, everyone else waits, and the room cools. If a reference genuinely matters, explain it in a line so the whole room is in on it, or cut it.
+#### How personal should a best friend's best man speech get?
+Personal in what you say, not in what you reveal. Saying plainly what his friendship has meant to you is the strongest material you have and almost nobody uses it. Disclosing something he has told you privately, or anything involving an ex, is not personal — it is a betrayal with an audience. The test is whether he would be glad it was said out loud tomorrow.
+#### What if my best friend and I have drifted apart?
+Say so, lightly, and make it the point. Friendships that survive distance are more interesting than ones that never faced it — "we went four years barely speaking and picked up mid-sentence" is a better line than any pretence of constant closeness. What you must not do is fake a familiarity the room can tell you no longer have.
+#### How do I say something sincere without it getting awkward?
+Be specific and keep it short. Awkwardness comes from vagueness held too long — "he's just a really great guy" leaves the room nowhere to go. Name one concrete thing he did for you, in one sentence, then move to the couple. Sincerity that arrives, lands, and moves on never feels uncomfortable; sincerity that lingers does.
+### Keep reading
+Want a draft to react to? Our free best man speech generator builds one from your own answers.
+Going for laughs? See how to write a funny best man speech without losing the room.
+Want to keep it brief? Read our guide to the short best man speech.
+Speaking for family instead? We have guides for a brother and a cousin.
+Speaking at his bachelor party too? The bachelor party speech guide covers the shorter, looser toast.
+### Years of Material, One Speech
+Answer a few questions about him and get a personalized best man speech draft in minutes. Free, no signup.
+Get Started for Free
+
+---
+
+# Best Man Speech for Your Cousin
+
+URL: https://www.bestmanspeechai.com/best-man-speech-for-cousin
+Published: 2026-08-10. Updated: 2026-08-10.
+
+## Best Man Speech for Your Cousin
+You have the family history a friend can never have, and often less of the recent story than anyone else speaking. This guide plays to the first and fixes the second.
+A best man speech for a cousin runs three to five minutes — roughly 500 to 750 words, the same as any best man speech. Open with the shared family childhood, because that is the material nobody else in the room has: the holidays, the summers, the family events you both endured together. Then fill the recent years honestly. Most cousins see the groom a few times a year, so ask his partner and one or two close friends for a story each rather than stretching thin memories to fit. Keep the family references to ones a stranger can follow — half the guests are not related to you, and unexplained names cost you the room. Close on the distance between the boy you remember and the man getting married, then toast the couple. If you are not especially close, run three tight minutes rather than five padded ones; nobody has ever objected to a short, warm speech.
+Published August 10, 2026
+5 min read
+Close or distant
+Warm & family-safe
+Write Your Cousin's Speech
+### The Cousin's Position Is Genuinely Unusual
+A brother gives a speech from inside the household. A best friend gives one from inside the adult life. You are usually somewhere neither of them can reach — family enough to have been at the christenings, distant enough to have missed most of his thirties. That combination has real advantages if you build around it.
+You have family history without the family baggage. You can tell a childhood story warmly without the complications a sibling carries into the same material. Nothing you say about the eight-year-old version of him is going to land on anyone in the room as a settling of scores.
+Half the room shares your reference points and half does not. This is the central technical problem of a cousin's speech. Family stories get a warm, knowing response from one side of the room and blank patience from the other. The fix is not to avoid family material — it is to tell it so a stranger enjoys it too.
+The recent years are usually thin, and that is fixable. Being asked to be best man by a cousin you see twice a year is common and flattering and slightly terrifying. The answer is reporting, not invention: other people have the stories you are missing, and they will hand them over gladly if you ask.
+### What Works and What Doesn't
+#### The Do's
+Open with the shared childhood — it is the material only you have.
+Interview two people who see him every week before you write.
+Pick a family story a stranger can follow without a family tree.
+Say plainly why he asked you, if it is a nice answer.
+Run three honest minutes rather than five padded ones.
+#### The Don'ts
+Don't perform a closeness the room knows you don't have.
+Don't name relatives the other half of the room has never met.
+Don't retell family lore everyone related to you already knows.
+Don't drift into a speech about your family instead of him.
+Don't reheat an old feud, even as an affectionate aside.
+### Your 4-Step Plan
+1
+#### Start Where Only You Were
+Cousins share the one setting nobody else in the room does: the family childhood. Christmases, the long summers, the caravan, the wedding you were both dragged to in matching outfits. It is warm material, it is safe with every generation present, and it establishes in ten seconds why you are the one holding the microphone.
+2
+#### Borrow the Years You Missed
+Most cousins see the groom a handful of times a year, which leaves a hole in the middle of the speech. Fill it properly rather than guessing: ask his partner, a housemate and a work friend for one story each. Two phone calls will give you better recent material than an evening of trying to remember.
+3
+#### Keep the Family Lore Legible
+Roughly half the room is not related to you, and every unexplained name costs you their attention. Use one childhood story that stands on its own, name at most two relatives, and skip the running family joke entirely. If it needs a family tree, it needs cutting.
+4
+#### Close on the Distance Travelled
+You have the one thing a friend cannot offer: a before-and-after measured in decades, from a specific childhood you both remember to the man at the top table. Name that distance in a sentence, turn to the couple, and toast them.
+### How Close Are You, Honestly?
+Answer this before you write a word. The two situations need different speeches, and writing the wrong one is the most common way a cousin's speech goes flat.
+#### If you grew up in each other's houses
+Write it as a brother would. You have the before-and-after, you have decades of material, and your problem is selection rather than supply — pick one childhood story and one adult observation and leave the rest out.
+The trap is assuming everyone shares your fluency in the family. Cousins raised close often slip into shorthand about relatives, houses and holidays that means nothing to the friends filling half the room.
+#### If you are family but not close
+Be a reporter. One childhood memory of your own to open, then material gathered from the people who see him weekly — his partner especially, who will give you the best line in the speech if you ask her a direct question.
+The trap is padding to reach an imagined minimum length. Three minutes of true, specific material is a good speech. Five minutes of warm generalities is the one guests forget before the dancing starts.
+### A Best Man Speech for a Cousin: Full Example
+Around 330 words — about two and a half minutes. Written for the harder case: cousins who were close as children and see each other a few times a year now.
+"Hello everyone — I'm Ben, I'm Adam's cousin, and I have known him longer than anyone in this room except the four people on that table."
+"Every summer until we were about fourteen, both our families went to the same cottage in Pembrokeshire. And every year, Adam appointed himself in charge. He made rotas. There was a rota for the good bedroom. He once presented our parents with a written case for why the drive should be broken up differently. He was nine."
+"We see each other less now than we did then — that is what happens, and I am not going to stand here and pretend otherwise. So before today I rang a few people who do see him every week. His flatmate from Bristol told me Adam still runs the house. A colleague told me he is the person everyone goes to when something has gone wrong, and that he has never once made anyone feel stupid for asking."
+"And Emma told me that when her mum was in hospital last year, Adam made a spreadsheet of who was visiting when, so nobody had to think about it. Which I have to tell you is the single most Adam thing I have ever heard. He was nine, and he is still doing it, and it turns out it is not bossiness at all — it is how he looks after people."
+"Adam, the boy with the rota grew up well. Emma, you have got a good one, and I suspect you already know exactly how the honeymoon is organised."
+"Everyone, please raise your glasses — to Adam and Emma."
+#### What makes it land
+The opening establishes the claim to the microphone in one line: length of history.
+The childhood story needs no family tree — a stranger follows it completely.
+It admits the distance openly, which buys enormous credibility for everything after.
+The borrowed material is credited, so the reporting reads as effort rather than absence.
+One childhood trait is tracked all the way to the present, giving a short speech a spine.
+The partner's story is the emotional peak, and it came from asking her a direct question.
+It ends early, warmly, and without padding.
+### Short on Material? Start With the Questions
+→
+The questions are the useful part when you are working from a thinner deck.
+Our generator asks the seven things a speechwriter would ask before writing anything, which doubles as a checklist of what to go and find out. Answer what you know, gather the rest from the people who see him weekly, and get a structured draft at the right length.
+Write Your Cousin's Speech Read the Full Guide
+### Cousin Best Man Speech FAQs
+#### Is it normal for a cousin to be the best man?
+Yes, and it is more common than people assume. Cousins who grew up in and out of the same houses often have a longer shared history than any school or work friend. There is no traditional rule reserving the role for a brother or a friend — the groom picks whoever he wants standing next to him.
+#### What should a cousin say in a best man speech?
+Lead with the shared childhood, because that is what you have and nobody else in the room does in quite the same way. Family holidays, the summers, the wedding you both got dragged to as kids — that material is warm, safe with every generation present, and instantly establishes why you are the one holding the microphone.
+#### What if I am not that close to my cousin?
+Do two things. Interview two or three people who see him weekly — his partner, a housemate, a work friend — and build the middle of the speech from what they give you. Then keep it shorter than you think you should; three honest minutes from someone who knows him well enough is far better than five padded ones. Never fake closeness, because a room can hear it instantly.
+#### How much family history should I include?
+Less than half the room can follow. Roughly half the guests are not related to you, and family lore has a steep entry price — every name you mention that a stranger does not recognise costs you attention. Use one childhood story that needs no family tree to understand, and skip the rest.
+#### Should I mention the wider family in the speech?
+One line, near the end, if it fits naturally. Acknowledging the aunts, uncles and grandparents who watched you both grow up is a genuinely lovely beat at a wedding where much of the room shares that history. Keep it to a sentence — a roll call of relatives turns the toast into a family meeting.
+#### How long should a cousin's best man speech be?
+Three to five minutes, the same as any best man speech, and closer to three if you are not especially close. Length is not how you demonstrate that you took the role seriously — specificity is. A tight three-minute speech with one real story lands better than five minutes of general warmth.
+### Keep reading
+Want a draft to react to? Our free best man speech generator builds one from your own answers.
+Not much recent material? A short best man speech is usually the right answer.
+Speaking for a sibling or a friend instead? See the guides for a brother and a best friend.
+For the full process — structure, openings, delivery — read our complete guide to writing a best man speech.
+Short on time? Our best man speech tips are the do's, don'ts, and timings in one page.
+### He Asked You for a Reason
+Answer a few questions about him and get a personalized best man speech draft in minutes. Free, no signup.
+Get Started for Free
+
+---
+
+# How to Write a Funny Best Man Speech
+
+URL: https://www.bestmanspeechai.com/funny-best-man-speech
+Published: 2026-08-10. Updated: 2026-08-10.
+
+## How to Write a Funny Best Man Speech
+Wedding laughs come from accurate detail, not from jokes. Which is excellent news, because remembering something precisely is much easier than being witty on demand.
+A funny best man speech needs three or four real laughs in three to five minutes, not a joke every twenty seconds. Build them from one running trait — something he does every time — and make each laugh out of a specific true detail rather than a punchline, because specificity is what a wedding room responds to. Mock the things he chose, never the things he cannot change: his terrible parking is fair, his hairline is not. Skip the material every room has already heard — ball-and-chain jokes, fake cue cards, reading out his texts, and anything at all involving an ex. Use the rule of three once, then pivot on the same trait into the sincere turn, because the humour exists to earn the ending rather than replace it. Test the whole speech out loud on one person who was not there: anything you have to explain will not survive the room.
+Published August 10, 2026
+7 min read
+3–4 real laughs
+Mixed-age room
+Write Your Speech
+### Where the Laughs Actually Come From
+Almost everybody writing a best man speech starts by trying to think of jokes. It is the wrong end of the problem, and it is why so many drafts end up as a list of one-liners bolted to a story that would have been funnier on its own.
+Specificity does the work. "He is disorganised" gets nothing. "He turned up to my wedding with two left shoes and a printed map of the wrong hotel" gets a laugh, and you did not write a joke — you remembered accurately. Every reliable laugh in a wedding speech is a detail nobody expected you to still have.
+The room wants you to succeed. A wedding audience is the friendliest crowd you will ever face — fed, seated, already fond of the groom, and slightly drunk. They will laugh at material that would die in a comedy club. What they will not do is follow a joke that needs explaining, or laugh at someone in the room who has not agreed to be laughed at.
+Funny is the vehicle, not the destination. The speeches people talk about afterwards are sincere ones with three great laughs, not joke-dense ones with a sentiment stapled to the end. Humour buys the room's attention. The last ninety seconds are what you spend it on.
+### What Works and What Doesn't
+#### The Do's
+Mock the things he chose, never the things he cannot change.
+Build jokes out of specific true detail rather than punchlines.
+Find one running trait and get three laughs out of it.
+Turn every roast back into warmth before you move on.
+Test the whole thing out loud on one person who was not there.
+#### The Don'ts
+Don't open cold with a gag — open with a line and a story.
+Don't write more than three or four real jokes into four minutes.
+Don't use marriage-is-a-prison material. It insults the couple.
+Don't pause waiting for a laugh. Carry on at the same pace.
+Don't let the funny speech end funny — land it sincerely.
+### Your 4-Step Plan
+1
+#### Find the Running Trait
+Stop hunting for jokes and look for the thing he does every single time. He is never on time, he cannot admit he is lost, he owns eleven identical shirts. A trait gives you three laughs from one idea and a sincere turn at the end, because every trait has a generous version of itself hiding inside it.
+2
+#### Write to the Detail, Not the Punchline
+Wedding laughs come almost entirely from specificity. "He is a bad cook" is nothing. "He served us a lasagne with the cardboard still in it, and defended it" is a laugh, and you did not have to write a joke — you just had to remember accurately. Detail is far easier to produce than wit, and it works better.
+3
+#### Use the Rule of Three, Then Turn
+Two ordinary items and a third that breaks the pattern is the most reliable structure in comedy, and it takes ten seconds to build. Use it once — twice at most. Then pivot on the same trait: the man who cannot walk away from a problem is also the man who drove four hours when you needed him.
+4
+#### Test It on One Person
+Read the whole thing aloud to somebody who was not present for any of it. Anything you have to explain will die in a room of a hundred and twenty. Watch for the polite smile rather than the laugh — that means the line is fond, not funny, which is fine mid-speech but cannot carry your opening.
+### Jokes That Always Die at Weddings
+Not because they are offensive, mostly — because every guest over thirty has heard them at four other weddings, and the room can feel a stock joke arriving.
+#### Ball and chain, last day of freedom, "he had a good run"
+The premise is that he has just made a mistake, in front of the person he made it with. It is the single most common way a best man insults the couple while trying to be funny.
+#### The fake speech, the wrong notes, the pretend cue cards
+Every room has seen it. It also spends your best thirty seconds — the moment the room is most attentive — on a bit that carries no information about the groom.
+#### Reading out his texts, emails, or dating profile
+It reads as a betrayal even when it is mild, and it puts the room in the uncomfortable position of laughing at something he did not agree to share.
+#### Anything involving an ex-partner
+There is no version of this that works. Not a hint, not an initial, not "we don't talk about Vegas". His partner is standing right there and so, frequently, is her family.
+#### The long inside joke with six people in on it
+Six people laugh, ninety wait, and the room cools by exactly the amount you need for the next joke to work. If it matters, translate it in a line so everyone is in.
+#### Jokes about his weight, his hairline, or his salary
+Things he did not choose. Mocking a decision is affectionate; mocking a circumstance is just a smaller person doing it in public.
+### How Far Can You Go? Three Tests
+Run every joke through all three. Anything that fails one of them is bachelor party material, not wedding material — which does not mean it is wasted.
+#### The grandmother test
+Picture the oldest person in the room hearing this line with no context. If it needs an apology, a wince, or a "sorry, Nan", it belongs at the bachelor party. This is not about being tame — it is about the fact that a room laughs together or not at all.
+#### The tomorrow test
+Would he be glad this was said, out loud, when he thinks about it tomorrow? Not "would he forgive it" — would he be glad. A best man speech is a gift with jokes in it, and the groom should finish the day pleased you were the one holding the microphone.
+#### The punching test
+Are you mocking a choice or a circumstance? His terrible parking, his refusal to read instructions, his 2014 jacket are all choices and all fair. His appearance, his family, his job, his ex-partners are not. Choices are funny; circumstances are just cruel.
+### A Funny Best Man Speech: Full Example
+Around 340 words. Three laughs, one trait, and a turn — and note that not one line in it is a joke you could tell about anybody else.
+"Good evening. I'm Tom, I've been Chris's best mate for nineteen years, and I have been asked to keep this short, which is the first instruction Chris has ever given anybody that I intend to follow."
+"Chris cannot admit he is lost. I want to be precise about this, because it is not that he gets lost — everybody gets lost. It is that he refuses to concede that it has happened. We once drove past the same Little Chef three times on the way to Cornwall and he described it, out loud, as 'a chain'."
+"He has walked us confidently into a private wedding in Prague. He has led four grown men around an IKEA for fifty minutes, in the wrong direction, against the arrows. And on his stag do he took us on a shortcut to a bar that was ninety seconds away, and we arrived forty minutes later, at a different bar, and he said — and I quote — 'this one's better anyway'."
+"Here is the thing though. That same refusal to admit defeat is why, when I lost my job three years ago, Chris turned up at my flat with a whiteboard. An actual whiteboard. He had a plan, none of it worked, and he never once suggested we stop. The man does not accept that things are hopeless, and I promise you that is a much better quality in a friend than it is in a driver."
+"Sophie — you have married a man who will never, ever ask for directions, and who will also never give up on you. On balance, I think you have done well."
+"Ladies and gentlemen, please raise your glasses — to Chris and Sophie."
+#### Why it works
+The opening line is a joke that also states who he is and why he is speaking.
+One trait carries the entire speech — nothing has to be set up twice.
+The Prague, IKEA and shortcut run is a rule of three, and the third breaks the pattern.
+Every laugh is a specific remembered detail, not a constructed punchline.
+The roast targets a choice — refusing to concede — never a circumstance.
+The pivot reuses the same trait, so the sincere turn feels earned rather than bolted on.
+It ends warm and steady, with the last laugh well before the toast.
+### Get the Structure, Then Add Your Own Jokes
+→
+The jokes have to be yours. The scaffolding does not.
+Answer seven questions about him — including the thing he always does — and our generator returns a draft with the running order, the pacing and the turn already in place. Then drop your own remembered details into the slots where the laughs go.
+Write Your Speech Read the Full Guide
+### Funny Best Man Speech FAQs
+#### How do you make a best man speech funny without being offensive?
+Joke about things he chose, not things he cannot change. His terrible parallel parking, his refusal to use a recipe, the jacket he has worn since 2014 — all chosen, all fair game. His appearance, his family, his job security, his ex-partners are not. The reliable version of this rule: mock his decisions, never his circumstances.
+#### What jokes should you never make in a best man speech?
+Anything about ex-partners, anything about the couple's sex life, "ball and chain" or "last day of freedom" material, jokes at the bride or other groom's expense, and the fake-telegrams or read-out-his-texts routine. The marriage jokes in particular are both tired and quietly insulting to the couple, since the premise is that the groom has just made a mistake.
+#### Is it better to be funny or heartfelt in a best man speech?
+Heartfelt, with jokes on the way there. The speeches people remember are sincere ones with two or three real laughs, not joke-dense ones with a sincere sentence bolted on. Humour buys you the room's attention; the sincerity is what you spend it on. If you have to choose one, choose the one that makes his mother cry.
+#### How do I know if a joke will actually land?
+Say it out loud to one person who was not there for the original event. If you have to explain any part of it, it will not survive a room of a hundred and twenty. Watch for the specific failure mode where they smile politely rather than laugh — that means the joke is fond rather than funny, which is fine in the middle of a speech but cannot carry your opening.
+#### Should I open a best man speech with a joke?
+Open with a line, not a gag. Name yourself and your relationship to him in one sentence, then move straight into a story that happens to be funny. A cold-open joke has no goodwill behind it yet, so it has to be excellent to work — whereas a story earns its laugh from detail, and detail is much easier to write than punchlines.
+#### What do I do if a joke gets no laugh?
+Keep going at the same pace and do not acknowledge it. The pause where a best man waits for a laugh that is not coming is far more uncomfortable than the missed joke itself, and apologising for it hands the room a reason to feel awkward on your behalf. Move to the next line as though it went exactly as planned — most people will not notice.
+### Keep reading
+Want a draft to react to? Our free best man speech generator builds one from your own answers.
+The material that failed the grandmother test still has a home — see the bachelor party speech guide.
+Fewer jokes, less time? Read the short best man speech guide.
+Speaking for a brother, a best friend or a cousin? Each one changes what you can joke about.
+For the full process — structure, openings, delivery — read our complete guide to writing a best man speech.
+### Get the Laughs, Land the Ending
+Answer a few questions about him and get a personalized best man speech draft in minutes. Free, no signup.
+Get Started for Free
+
+---
+
+# How to Write a Short Best Man Speech
+
+URL: https://www.bestmanspeechai.com/short-best-man-speech
+Published: 2026-08-10. Updated: 2026-08-10.
+
+## How to Write a Short Best Man Speech
+Nobody in the history of weddings has complained that the best man finished early. Short is not a compromise — it is usually the better speech.
+A short best man speech runs one to three minutes — roughly 130 to 390 words, at the 130-words-a-minute pace real spoken delivery runs at once you allow for pauses and laughs. The structure is one line of introduction, one story, one sentence turning to the couple, and the toast. The critical rule is that a short speech is not a summarised long speech: pick a single story and delete the others entirely rather than trimming all of them, because two stories at half length is how short speeches fail. Cut the apology for being nervous, the thank-yous that belong to the groom, and any joke needing more than two sentences of setup — that alone usually saves forty seconds. When you cut, protect the concrete details and compress the context instead; the specifics are the only lines that land. Keep the toast at full length whatever else goes.
+Published August 10, 2026
+5 min read
+1–3 minute speech
+One story, one toast
+Write Your Speech
+### Why Short Usually Wins
+By the time you stand up, the room has been sitting for two hours and has already heard at least one other speech. Attention is a resource you are borrowing, and the best man is very often borrowing the last of it.
+Length reads as under-preparation, not effort. A rambling speech looks like a first draft being delivered live. A tight one is obviously the product of decisions. Guests cannot see how long you worked on it — they can only see whether you chose.
+Every extra minute increases the risk. More jokes means more jokes that can miss. More stories means more chances to lose the room, hit a reference nobody follows, or wander somewhere you did not plan to go. Short speeches fail far less often, and they fail far less badly.
+Specificity is what signals care. One vivid, clearly-chosen story proves you thought hard about him. Four minutes of general warmth proves nothing at all, and it is what people politely forget on the way to the bar.
+### How Many Words Is a Short Speech?
+Spoken delivery runs at about 130 words a minute once you account for pauses and laughs — considerably slower than most people read aloud when practising alone.
+#### 1 minute
+~130 words
+One line of introduction, one image of him, the toast. This is a toast rather than a speech — right for a small wedding, a second speaker, or a groom who asked you to keep it tiny.
+#### 2 minutes
+~260 words
+Introduction, one story with two real details, one sentence turning to the couple, the toast. This is the sweet spot for a short speech and it is a genuinely good speech, not a compromise.
+#### 3 minutes
+~390 words
+The same shape with room for a second laugh and a proper sincere beat before the toast. At this length you are no longer writing a short speech — you are writing a normal one that respects the room.
+### What Works and What Doesn't
+#### The Do's
+Choose one story and commit the whole speech to it.
+Start at the story — skip the warm-up entirely.
+Keep the concrete details; they are what make it land.
+Time it out loud at roughly 130 words a minute.
+Give the toast its full moment, however short the rest is.
+#### The Don'ts
+Don't open by apologising for being nervous or brief.
+Don't deliver thank-yous that belong to the groom or the hosts.
+Don't keep a second story 'just in case'. It is why you ran long.
+Don't swap details for adjectives to save words. Cut whole beats instead.
+Don't rush the delivery to fit. Cut the text, not the pauses.
+### Your 4-Step Plan
+1
+#### Pick One Story and Kill the Rest
+Short speeches are not summarised long speeches. Choose the single story that shows who he is, and delete the others without keeping a trimmed version of any of them. Two stories at half length is the most common short-speech failure — neither gets the detail it needs to land.
+2
+#### Delete the Throat-Clearing
+The apology, the joke about how nervous you are, the thank-yous that belong to the groom, the "for those of you who don't know me" preamble that runs four sentences. That is thirty to forty seconds of most drafts and none of it is why anyone is listening. One line to say who you are, then straight in.
+3
+#### Compress the Setup, Keep the Detail
+The instinct when cutting is to strip specifics and keep structure, which produces a short speech nobody remembers. Do the opposite. Cut the context down to a single sentence, then protect the two or three concrete details — the actual object, the actual thing he said — because those are the only lines that will land.
+4
+#### Land the Toast Without Hurrying
+A short speech ends the same way a long one does: turn to the couple, say one thing you genuinely believe about them, raise your glass, and name them both clearly. Do not sprint the last ten seconds because the rest was quick. The toast is the part the room participates in.
+### The Cut List, in Order
+Work down this list until you hit your target length. Almost every five-minute draft gets under three without losing a single thing anyone came to hear.
+1 The apology for being nervous, and the joke about how you are not a public speaker.
+2 Thank-yous that belong to the groom or whoever is hosting — they have already been said.
+3 The second story. Then the third. Keep the best one, not the first one you thought of.
+4 Any joke that needs more than two sentences of setup to work.
+5 Names and references the room does not know, and the sentences spent explaining them.
+6 Adjectives standing in for detail. "He is incredibly generous" costs a line and proves nothing.
+7 The wind-up before the toast: "so if you could all please now be upstanding, and join me in..."
+### A Short Best Man Speech: Full Example
+195 words — about ninety seconds out loud. One introduction line, one story, one turn, one toast, and nothing else at all.
+"I'm Alex, I've known Dan since we were seven, and I've been told I have three minutes, so I'm going to use one and a half of them."
+"When we were nineteen, Dan drove me to the airport at four in the morning for a flight I ended up missing. He didn't say a word about it. He bought two coffees, sat with me in the car park until the next desk opened, and drove me back the following night to do it all again."
+"He has been doing versions of that for twenty-four years. Dan is the person who turns up, does not make it a story, and never mentions it afterwards. If you know him at all, you have almost certainly been on the receiving end of it and never properly thanked him either."
+"Priya — you already know this about him. I noticed it the first evening I met you, because you were the first person I'd ever seen thank him for it out loud."
+"Please raise your glasses. To Dan and Priya."
+#### What makes it work at this length
+The introduction is one line and doubles as a joke about brevity.
+There is exactly one story, and it keeps its details — the coffees, the car park, the second attempt.
+No context is spent explaining who anyone is or why they were travelling.
+The trait is named in a single sentence rather than demonstrated three times.
+The line about the partner is an observation, so it earns its place in a tight speech.
+The toast is unhurried and unadorned — no wind-up, no throat-clearing.
+Nothing is summarised. Everything that survived the cut is at full strength.
+### Let the Tool Hold the Length
+→
+Running long is the most common mistake best men make — so the generator holds the length for you.
+Answer seven questions about him and get a structured draft that already fits the time, with the running order and the toast in place. Then cut it further if you want ninety seconds — it is far easier to trim a draft than to write short from nothing.
+Write Your Speech Read the Full Guide
+### Short Best Man Speech FAQs
+#### Is a two-minute best man speech too short?
+No. Two minutes of one well-told story with a proper toast is a good speech, and a great deal better than five minutes of padding. The room has usually sat through two speeches before yours, and nobody in the history of weddings has complained that the best man finished early.
+#### How many words is a two-minute best man speech?
+Around 250 to 300 words. Spoken delivery runs at roughly 130 words a minute once you account for pauses and laughs, which is slower than most people read aloud when practising. If your draft is 500 words you are writing a four-minute speech, whatever the page looks like.
+#### What should I cut first from a best man speech?
+In this order: the thank-yous that are not yours to give, the apology for being nervous, the second story, every adjective doing the work a detail should do, and any joke needing more than two sentences of setup. That list alone usually takes a five-minute draft to under three without touching anything anyone came to hear.
+#### Does a short best man speech still need a toast?
+Always. The toast is the one structurally required part — it is the reason the room is holding glasses. Cut a story, cut the jokes, cut the preamble, but turn to the couple, say one thing you believe about them, and name them both clearly at the end.
+#### Will people think I did not put in effort if my speech is short?
+The opposite, generally. Length reads as under-preparation, not over-preparation — a rambling speech looks like a first draft delivered live, while a tight one is obviously the product of cutting. Specificity is what signals effort. One vivid, clearly-chosen story proves you thought about it far more convincingly than four minutes of general warmth.
+### Keep reading
+Want a draft to cut down? Our free best man speech generator builds one from your own answers.
+Need the laughs to land in less time? Read how to write a funny best man speech.
+Speaking for a brother, a best friend or a cousin? Each guide has its own worked example.
+For the full process — structure, openings, delivery — read our complete guide to writing a best man speech.
+Short on time yourself? Our best man speech tips are the do's, don'ts, and timings in one page.
+### Say Less, Land Harder
+Answer a few questions about him and get a personalized best man speech draft in minutes. Free, no signup.
+Get Started for Free
+
+---
+
+# Bachelor Party Speech: Tips & Examples
+
+URL: https://www.bestmanspeechai.com/bachelor-party-speech
+Published: 2025-07-25. Updated: 2026-08-11.
+
+## How to Write a Killer Bachelor Party Speech
+The perfect bachelor party speech is a mix of a loving roast and a heartfelt toast. This guide will help you find that sweet spot between hilarious and heartfelt.
+A bachelor party speech is a short toast given to the groom and his friends before the wedding, usually over dinner early in the evening while everyone is still coherent. It runs one to two minutes — far shorter than the wedding speech — and follows four steps: pick one angle about the groom, choose a single funny story that illustrates it, structure it as intro, story, a beat of sincerity, then toast. Because there are no grandparents in the room you can roast harder than at the wedding, but the test still holds: would the groom be happy for this story to be repeated tomorrow? Leave out exes, anything genuinely humiliating, and anything told to you in confidence. Give it early in the evening, over dinner, while everyone is still coherent — leave it late and half the group has wandered off. End by raising a glass and naming him clearly so the room knows to join in.
+Published July 25, 2025 · Updated August 11, 2026
+5 min read
+Perfect for best men
+Roast & Toast
+Write the Wedding Speech Free You almost certainly have that one to write too. This guide stays free either way.
+### The Golden Rules of the Bachelor Party Toast
+#### The Do's
+Keep it short and sweet (1-3 minutes max).
+Tell one great, funny story (that won't get him in trouble).
+Roast him gently, but with love.
+End with a sincere, quick toast to the groom.
+Mention how excited you are for the wedding.
+#### The Don'ts
+Don't tell stories that could genuinely upset his partner.
+Don't bring up exes. Ever.
+Don't make it a long list of inside jokes nobody understands.
+Don't get too drunk before you have to speak.
+Don't forget to prepare at least a little bit.
+### Your 4-Step Plan to a Legendary Toast
+1
+#### Find Your Angle
+Decide on the main theme. Is it his terrible dancing? His loyalty? His weird obsession with collecting bottle caps? Pick one core idea.
+2
+#### Pick One Killer Story
+You don't need a full biography. Choose one funny, revealing, and appropriate story that illustrates your main angle.
+3
+#### Structure the Toast
+Follow this simple structure: Quick intro -> The funny story -> A moment of sincerity -> The toast. That's it.
+4
+#### End with a Bang
+Your last line is the toast. Make it simple and from the heart. "To [Groom's Name]! May his married life be as fun as this weekend."
+### From Bachelor Party Toast to Best Man Speech
+→
+Think of the bachelor party speech as the warm-up act for your official best man speech at the wedding.
+It's your chance to share the funnier, more casual stories that might not fit into the formal setting of the wedding reception. If the groom is your brother, our guide to the best man speech for a brother covers what changes once your parents are in the room.
+Our generator writes the wedding speech — the 500-to-750-word one with the structure, the turn toward the couple and the toast. The bachelor party toast is ninety seconds and the guide above is genuinely all you need for it.
+Write the Wedding Speech Free Plan Your Wedding Speech
+### A Bachelor Party Speech Example
+Around 190 words — roughly ninety seconds out loud. Short enough to hold a room that is standing up and drinking.
+"Right — everyone grab a drink, this'll take ninety seconds."
+"I've known Jack for twenty years, and in that time I have never once seen him admit he's lost. Not once. We spent an hour and a half walking around Lisbon last summer while he insisted the restaurant was 'basically right here.' We ended up eating at a petrol station. He described it as 'a find.'"
+"And genuinely, that's the man. Absolutely certain, frequently wrong, and somehow you still end up having a good night. Which, now I say it out loud, is the best possible description of every trip we've ever taken with him."
+"Sarah knows exactly what she's signing up for, and she's marrying him anyway, which tells you everything about how good he is to be around."
+"So — to Jack. May his married life be as fun as this weekend, and may he never once admit he took a wrong turn. To Jack!"
+#### What makes it land
+It signals the length up front, so nobody is checking their watch.
+One angle — he never admits he's lost — and one story that proves it.
+The roast is about a harmless flaw, not anything genuinely embarrassing.
+It turns sincere for exactly one sentence, which is all this setting needs.
+The callback in the final line ties the toast back to the joke.
+### Bachelor Party Speech FAQs
+#### How is a bachelor party speech different from a wedding speech?
+It is shorter, looser, and the audience is entirely people who know the groom. You can lean harder into the roast because there are no grandparents in the room — but it still needs a sincere turn at the end. The wedding speech is a performance; this one is a toast among friends.
+#### How long should a bachelor party toast be?
+One to two minutes. People are standing, drinking, and half-listening. Get in, land one story, toast, get out.
+#### How rude is too rude?
+The test is whether the groom would be happy for this story to be repeated tomorrow. Roast his terrible dancing, his cooking, his refusal to admit he is lost — not anything involving an ex, anything genuinely humiliating, or anything he has told you in confidence.
+#### When should I give the bachelor party speech?
+Early in the evening, while everyone is still coherent. Dinner is usually the natural moment. Waiting until late means half the group has wandered off and the other half will not remember it.
+### Keep reading
+The material that is too much for the wedding belongs here — and the material that works at both is worth getting right. See how to write a funny best man speech.
+The wedding speech is the longer, harder one. Our complete guide to writing a best man speech covers structure, openings and delivery.
+Want to keep the wedding speech tight? The short best man speech guide has word counts and a cut list.
+Speaking for a brother, a best friend or a cousin? Each has its own guide and worked example.
+Just want the rules? Our best man speech tips are the do's, don'ts and timings on one page.
+### The Wedding Speech Is the Hard One
+You have ninety seconds to fill this weekend and five minutes to fill on the day. Answer a few questions about the groom and get a personalized best man speech draft in minutes. Free, no signup.
+Get Started for Free
+
+---
+
+# Best Man Speech for Two Grooms
+
+URL: https://www.bestmanspeechai.com/twogrooms
+Published: 2025-06-23. Updated: 2026-07-27.
+
+## Best Man Speech for Two Grooms
+Published June 23, 2025 · Updated July 27, 2026
+A best man speech at a two-groom wedding follows the same shape as any other: introduce yourself, tell a story about the groom you know, turn toward the couple, and raise a toast. What changes is the assumptions baked into the stock material. Bride jokes, "ball and chain" lines, and anything about who wears the trousers all have to go — and so does making the couple's sexuality the theme of the speech. They are getting married, not being congratulated for who they are. Ask the couple early who is actually speaking, since some two-groom weddings have a best man for each groom, some have one shared best person, and some skip the role entirely. If you only know one groom well, say so honestly, then spend real time on what you have seen in the relationship. The failure mode to avoid is a speech that treats one groom as a guest at his own wedding.
+Giving a best man speech at a wedding with two grooms is a special honor. These tips will help you craft a speech that celebrates both individuals and their unique love story. Best Man Speech AI can assist you in creating a personalized, heartfelt speech that honors this special occasion.
+Start Your Speech with Best Man Speech AI
+### Do:
+Introduce yourself and explain your relationship to both grooms.
+Share stories that highlight the individuality of each groom.
+Discuss how the grooms complement and support each other.
+Include anecdotes about their relationship and journey together.
+Acknowledge the significance of their union, especially if they faced challenges.
+Highlight the love and support from family and friends.
+End with a heartfelt toast to the couple's future together.
+### Don't:
+Make assumptions about gender roles or stereotypes.
+Use heteronormative language or jokes.
+Compare their relationship to straight marriages.
+Mention past relationships unless explicitly approved by both grooms.
+Share overly personal or embarrassing stories without permission.
+Make jokes about 'who proposed' or 'who wears the pants'.
+Ramble - keep it concise and meaningful.
+### How Best Man Speech AI Helps with Two-Groom Weddings
+Best Man Speech AI is designed to help you create a speech that's perfectly tailored for a wedding with two grooms:
+Provides templates and suggestions specifically for two-groom weddings
+Offers inclusive language options to celebrate the couple's unique journey
+Helps balance stories and anecdotes about both grooms
+Suggests ways to acknowledge the significance of their union
+Assists in crafting a tone that's respectful, celebratory, and personalized
+With Best Man Speech AI, you'll have the tools to create a speech that truly honors and celebrates both grooms on their special day.
+Craft Your Speech Now
+### Two-Groom Wedding Speech Questions
+#### Who gives the best man speech at a wedding with two grooms?
+Whatever the couple decides. Some two-groom weddings have a best man for each groom, some have one shared best person, and some skip the role entirely in favour of a friend or sibling speaking. Ask the couple early rather than assuming the traditional structure applies.
+#### How do I address both grooms in the speech?
+Give both of them real presence. If you only know one groom well, say so honestly and then spend genuine time on what you have seen in the relationship — how the other groom changed your friend, a moment you noticed between them. What lands badly is a speech that treats one groom as a guest at his own wedding.
+#### Does the traditional best man speech structure still work?
+Yes. Introduction, a story about the groom you know, a turn toward the couple, and a toast works regardless of who is marrying whom. The structure is sound — it is the assumptions baked into the stock jokes that need dropping.
+#### What should I avoid at a same-sex wedding?
+Bride jokes and "ball and chain" material obviously do not apply, but the subtler trap is making the couple's sexuality the theme of the speech. They are getting married, not being congratulated for who they are. Treat it the way you would any wedding: talk about the people.
+### Keep reading
+The fundamentals apply to any wedding — our complete guide to writing a best man speech covers structure, openings, and delivery.
+For the general do's and don'ts, see our best man speech tips.
+Speaking for your brother? Our best man speech for a brother guide covers the sibling angle at any wedding.
+
+---
+
+# Policies
+
+- Privacy policy: https://www.bestmanspeechai.com/privacy
+- Terms and conditions: https://www.bestmanspeechai.com/terms
